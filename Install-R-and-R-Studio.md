@@ -17,6 +17,9 @@ We will install R in some simple steps which are described below
 
 * Choose your operating system and click it
 
+<img width="984" alt="Screenshot 2020-04-09 at 7 40 41 PM" src="https://user-images.githubusercontent.com/49519053/78925660-14c28280-7a9c-11ea-9bd2-d9cccc940c97.png">
+
+
 
 
 
