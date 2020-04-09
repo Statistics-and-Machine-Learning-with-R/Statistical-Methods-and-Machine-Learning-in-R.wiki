@@ -5,7 +5,13 @@ WELCOME to R, The language of Data-Science. R is by far the most interactive lan
 We will install R in some simple steps which are described below 
 
 
-# STEP-1
+# STEPS-1 (Install R)
 * Open the link (https://www.r-project.org/)
 * Goto --> Download R as prescribed 
+<img width="984" alt="Screenshot 2020-04-09 at 7 40 41 PM" src="https://user-images.githubusercontent.com/49519053/78924682-8a2d5380-7a9a-11ea-804f-191f656cfef5.png">
+* Goto --> O-Cloud and click
+
+* Choose your operating system and click it
+
+
 
