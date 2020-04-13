@@ -3,3 +3,6 @@
 
 **Getting Started with R**
 * [Install R and R-Studio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio )
+
+**User-Interface**
+* [What is Shiny](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Shiny-Dashboard)
