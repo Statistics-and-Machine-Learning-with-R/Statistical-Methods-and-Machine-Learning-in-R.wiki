@@ -10,5 +10,5 @@
 
 
 **Testing Methods**
-* [T-Test]()
+* [T-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test)
 * [U-Test]()
