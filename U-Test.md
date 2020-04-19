@@ -38,7 +38,7 @@ U-Test is to be used as an alternative to the two sample t-test (for example bec
 
 <br>
 <br>
-<p align="justify">
+<p align="left">
 
 <img width="200" alt="Screenshot 2020-04-19 at 1 14 23 PM" src="https://user-images.githubusercontent.com/49519053/79686380-352ed180-8240-11ea-9630-6a05d293df18.png"> 
 
