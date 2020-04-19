@@ -1,9 +1,10 @@
 # Need of U-Test in the presence of T-Test: 
 <br>
-<p align="center"> The two sample t-test is one of the most used statistical procedures. Its purpose is to test the hypothesis that the means of two groups are the same. The test assumes that the variable in question is normally distributed in two groups. When this assumption is in doubt, the non-parametric Wilcoxon-Mann-Whitney (or rank sum ) test is sometimes suggested as an alternative to the t-test (e.g. the Wikipedia page on the t-test), which doesn't rely on distributional assumptions. 
+<p align="justify"> The two sample t-test is one of the most used statistical procedures. Its purpose is to test the hypothesis that the means of two groups are the same. The test assumes that the variable in question is normally distributed in two groups. When this assumption is in doubt, the non-parametric Wilcoxon-Mann-Whitney (or rank sum ) test is sometimes suggested as an alternative to the t-test (e.g. the Wikipedia page on the t-test), which doesn't rely on distributional assumptions. 
 <br>
 U-Test is to be used as an alternative to the two sample t-test (for example because the normality assumption made by the latter is in doubt), it would seem a reasonable requirement that it ought to be testing the same 'thing'. What null and alternative hypotheses is U-Test testing? Although papers or books may present a single set of hypotheses, it turns out the WMW test is valid under a range of different sets of possible null and alternative hypotheses.But the commonly stated hypotheses are that the distributions in the two groups are the same (null) vs that the probability that a random observation from group 1 exceeds a random observation from group 2 differs from 0.5 (under the null this probability is 0.5).
 </p>
+
 # U-Test and It's Functionality:
 
 * It is non parametric test equivalent of independent T-Test
@@ -14,10 +15,10 @@ U-Test is to be used as an alternative to the two sample t-test (for example bec
  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 'Figure-1' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 'Figure-2'
 
 <p align="center">
-<img width="400" alt="Screenshot 2020-04-19 at 12 43 18 PM" src="https://user-images.githubusercontent.com/49519053/79685870-3958f000-823c-11ea-9b01-61a55e5efe64.png">
+<img width="300" alt="Screenshot 2020-04-19 at 12 43 18 PM" src="https://user-images.githubusercontent.com/49519053/79685870-3958f000-823c-11ea-9b01-61a55e5efe64.png">
 &nbsp; &nbsp; &nbsp; 
 
-<img width="400" alt="Screenshot 2020-04-19 at 12 47 06 PM" src="https://user-images.githubusercontent.com/49519053/79685883-52fa3780-823c-11ea-8c75-f3606c6ff74c.png">
+<img width="300" alt="Screenshot 2020-04-19 at 12 47 06 PM" src="https://user-images.githubusercontent.com/49519053/79685883-52fa3780-823c-11ea-8c75-f3606c6ff74c.png">
 </p>
 
 * U-Statistics is applied on this data to check the comparison of two groups w.r.t their salaries in terms of rank.
