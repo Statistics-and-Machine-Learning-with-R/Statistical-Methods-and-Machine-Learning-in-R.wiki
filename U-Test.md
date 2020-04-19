@@ -44,7 +44,8 @@ U-Test is to be used as an alternative to the two sample t-test (for example bec
 
 <img width="200" alt="Screenshot 2020-04-19 at 1 14 45 PM" src="https://user-images.githubusercontent.com/49519053/79686383-3a8c1c00-8240-11ea-947a-5863b18aa0c6.png">
 
-<img width="200" alt="Screenshot 2020-04-19 at 1 15 05 PM" src="https://user-images.githubusercontent.com/49519053/79686404-6909f700-8240-11ea-9990-7845f03b8baf.png">  </p>
+<img width="200" alt="Screenshot 2020-04-19 at 1 15 05 PM" src="https://user-images.githubusercontent.com/49519053/79686404-6909f700-8240-11ea-9990-7845f03b8baf.png"> 
+ </p>
   <br>
 <br>
 
