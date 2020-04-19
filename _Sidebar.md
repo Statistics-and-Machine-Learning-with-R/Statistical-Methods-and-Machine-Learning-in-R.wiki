@@ -14,4 +14,4 @@
 * [U-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
 
 **General Terms**
-* [Normalisation](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-Data-Normalization-and-Why-Is-It-Important%3F)
+* [Normalization](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-Data-Normalization-and-Why-Is-It-Important%3F)
