@@ -13,5 +13,5 @@
 * [T-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test)
 * [U-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
 
-**General Terms**
-* [Normalization](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalize-Data-in-R)
+**Normalization**
+* [Normalize Data in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalize-Data-in-R)
