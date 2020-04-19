@@ -1,5 +1,5 @@
 ## What is T-Test:  
-
+<p align="justify">
 **A t-test is a statistic that checks, if two means/averages (of two groups) are reliably different from each other**
 
 ### Why not just MEAN:
@@ -54,7 +54,7 @@
 * It performs the same job as t-test, but it can work with normal distribution and ordered level data.
 
 
-
+</p>
 
 
  
