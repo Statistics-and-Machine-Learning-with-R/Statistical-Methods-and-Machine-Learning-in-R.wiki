@@ -18,8 +18,8 @@
 * [U-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
 
 **Group Comparison of Variables of 2 Groups**
-* [ANOSIM]()
-* [PERMANOVA]()
+* [Analysis of Similarities (ANOSIM)]()
+* [Permutational Analysis of Variance (PERMANOVA)]()
 
 **Comparison of Multiple Groups**
 * [ANOVA]()
