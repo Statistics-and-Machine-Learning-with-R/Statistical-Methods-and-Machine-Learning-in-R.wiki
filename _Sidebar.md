@@ -8,11 +8,19 @@
 * [What is Shiny](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-Shiny/_edit)
 * [Official Website](https://shiny.rstudio.com/) 
 
+**Normalization**
+* [Normalize Data in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalize-Data-in-R)
 
-**Testing Methods**
+
+**Group Comparison of Variables within 2 Groups**
 * [T-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test)
    * [t test1]()
 * [U-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
 
-**Normalization**
-* [Normalize Data in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalize-Data-in-R)
+**Group Comparison of Variables of 2 Groups**
+* [ANOSIM]()
+* [PERMANOVA]()
+
+**Comparison of Multiple Groups**
+* [ANOVA]()
+* [Kruskal-Wallis-Test]()
