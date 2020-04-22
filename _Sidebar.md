@@ -13,14 +13,14 @@
 
 
 **Group Comparison of Variables within 2 Groups**
-* [T-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test)
+* [Student's T-Test (T-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test)
    * [t test1]()
-* [U-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
+* [Mann-Whitney U Test (U-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
 
 **Group Comparison of Variables of 2 Groups**
 * [Analysis of Similarities (ANOSIM)]()
 * [Permutational Analysis of Variance (PERMANOVA)]()
 
 **Comparison of Multiple Groups**
-* [ANOVA]()
-* [Kruskal-Wallis-Test]()
+* [Analysis of Variance (ANOVA)]()
+* [Kruskal-Wallis-Test (H-Test)]()
