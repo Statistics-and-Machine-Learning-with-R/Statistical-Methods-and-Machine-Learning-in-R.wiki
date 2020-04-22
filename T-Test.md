@@ -1,6 +1,6 @@
 ## What is T-Test:  
 <p align="justify">
-**A t-test is a statistic that checks, if two means/averages (of two groups) are reliably different from each other**
+A t-test is a statistical hypothesis check which checks if two means/averages (of two groups) are reliably different from each other
 
 ### Why not just MEAN:
 * Looking at mean may show a difference but we cannot be sure if it is reliable difference.
