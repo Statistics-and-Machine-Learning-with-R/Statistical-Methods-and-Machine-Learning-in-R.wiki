@@ -28,7 +28,7 @@ U-Test is to be used as an alternative to the two sample t-test (for example bec
 <img width="600" alt="Screenshot 2020-04-19 at 1 05 46 PM" src="https://user-images.githubusercontent.com/49519053/79686191-ce5ce880-823e-11ea-99d7-9ad9b60840cd.png">
 </p> <br>. 
 
-* **Calculation of U:**  
+**Calculation of U:**  
 
 * We calculate 'sum of ranks' and 'mean rank' according to position of person (Figure-4).
 * And underline the group with less value of 'sum of ranks',In this case it is 'Sales'
