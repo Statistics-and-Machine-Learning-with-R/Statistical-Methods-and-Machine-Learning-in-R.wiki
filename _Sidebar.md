@@ -18,7 +18,7 @@
 * [Mann-Whitney U Test (U-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
 
 **Group Comparison of Variables of 2 Groups**
-* [Analysis of Similarities (ANOSIM)](https://github.com/Rizvix0/DE_Project_MetaProtStat.wiki/ANOSIM)
+* [Analysis of Similarities (ANOSIM)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOSIM)
 * [Permutational Analysis of Variance (PERMANOVA)]()
 
 **Comparison of Multiple Groups**
