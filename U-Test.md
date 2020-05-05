@@ -70,8 +70,8 @@ U-Test is to be used as an alternative to the two sample t-test (for example bec
 <br>
 <br>
 
-* For n1 and n2, corresponding critical value is 0(zero).
-* And for U=1 and alpha .05 we find that <br> p>.05;n.s (there is no significant difference between two groups.
+* For n1 and n2, corresponding critical value is 0 (zero).
+* And for U=1 and alpha = .05 we find that <br> p>.05; n.s (there is no significant difference between two groups.
 
 
 <br>
