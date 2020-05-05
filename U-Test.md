@@ -1,34 +1,45 @@
-# Need of U-Test in the presence of T-Test: 
+## Why U-Test over T-Test: 
 <br>
 <p align="justify"> The two sample t-test is one of the most used statistical procedures. Its purpose is to test the hypothesis that the means of two groups are the same. The test assumes that the variable in question is normally distributed in two groups. When this assumption is in doubt, the non-parametric Wilcoxon-Mann-Whitney (or rank sum ) test is sometimes suggested as an alternative to the t-test (e.g. the Wikipedia page on the t-test), which doesn't rely on distributional assumptions. 
+
 <br>
-U-Test is to be used as an alternative to the two sample t-test (for example because the normality assumption made by the latter is in doubt), it would seem a reasonable requirement that it ought to be testing the same 'thing'. What null and alternative hypotheses is U-Test testing? Although papers or books may present a single set of hypotheses, it turns out the WMW test is valid under a range of different sets of possible null and alternative hypotheses.But the commonly stated hypotheses are that the distributions in the two groups are the same (null) vs that the probability that a random observation from group 1 exceeds a random observation from group 2 differs from 0.5 (under the null this probability is 0.5).
+U-Test is to be used as an alternative to the two sample t-test (for example because the normality assumption made by the latter is i## ## n doubt), it would seem a reasonable requirement that it ought to be testing the same 'thing'. What null and alternative hypotheses is U-Test testing? Although papers or books may present a single set of hypotheses, it turns out the WMW test is valid under a range of different sets of possible null and alternative hypotheses.But the commonly stated hypotheses are that the distributions in the two groups are the same (null) vs that the probability that a random observation from group 1 exceeds a random observation from group 2 differs from 0.5 (under the null this probability is 0.5).
 </p>
 
-# U-Test and It's Functionality:
+## Functionality:
 
 * It is non parametric test equivalent of independent T-Test
 * Unlike t-test, this test compares independent groups/samples by rank test. 
 * Let's take a sample data of two groups 'Sales' person and 'Manager' person <br> (Figure-1) and categorise them in ranks based on their salary{in contrast to t-test number of data-points in groups are not equal}.
 * And order them with respect to their ranks (Figure-2).
+
 <br>
- &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 'Figure-1' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  'Figure-2'
+
+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 'Figure-1' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  'Figure-2'
 
 <p align="center">
 <img width="300" alt="Screenshot 2020-04-19 at 12 43 18 PM" src="https://user-images.githubusercontent.com/49519053/79685870-3958f000-823c-11ea-9b01-61a55e5efe64.png">
 &nbsp; &nbsp; &nbsp; 
 
+
 <img width="300" alt="Screenshot 2020-04-19 at 12 47 06 PM" src="https://user-images.githubusercontent.com/49519053/79685883-52fa3780-823c-11ea-8c75-f3606c6ff74c.png">
 </p>
 
-* U-Statistics is applied on this data to check the comparison of two groups w.r.t their salaries in terms of rank.
+<br>
+
+* U-Statistics is applied on this data to check the comparison of two groups with respect to their salaries in terms of rank.
   * Where U-stat states, Degree of overlap in ranks between the two groups.
   * Bigger U-value is bigger overlap between groups and vice versa.
+
+<br>
+
 <p align="center">
 <img width="600" alt="Screenshot 2020-04-19 at 1 05 46 PM" src="https://user-images.githubusercontent.com/49519053/79686191-ce5ce880-823e-11ea-99d7-9ad9b60840cd.png">
-</p> <br>. 
 
-**Calculation of U:**  
+</p> 
+<br>
+
+## Calculation of U: 
 
 * We calculate 'sum of ranks' and 'mean rank' according to position of person (Figure-4).
 * And underline the group with less value of 'sum of ranks',In this case it is 'Sales'
@@ -63,5 +74,5 @@ U-Test is to be used as an alternative to the two sample t-test (for example bec
 * And for U=1 and alpha .05 we find that <br> p>.05;n.s (there is no significant difference between two groups.
 
 
-
+<br>
 
