@@ -6,3 +6,10 @@ ANOSIM tests whether distances between groups are greater than within groups. Gi
 
 
 The ANOSIM test is similar to an ANOVA hypothesis test, but it uses a dissimilarity matrix as input instead of raw data. It is also non-parametric, meaning it doesn’t assume much about your data (like normal distribution etc), so it’s a good bet for often-skewed microbial abundance data.
+
+<br>
+
+![Anosim](https://user-images.githubusercontent.com/57228346/81042622-d2c90880-8eb0-11ea-8f59-e79a0d820f71.png)
+
+<br>
+
