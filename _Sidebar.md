@@ -19,7 +19,7 @@
 
 **Group Comparison of Multivariate Data**
 * [Analysis of Similarities (ANOSIM)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOSIM)
-* [Permutational Multivariate  Analysis of Variance (PERMANOVA)]()
+* [Permutational Multivariate  Analysis of Variance (PERMANOVA)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Permutational-Multivariate-Analysis-of-Variance)
 
 **Comparison of Multiple Groups**
 * [Analysis of Variance (ANOVA)]()
