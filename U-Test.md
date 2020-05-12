@@ -1,16 +1,18 @@
 ## Why U-Test over [T-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test) : 
+
+![mann-whitney-u-and-homogeneity-of-variance_orig](https://user-images.githubusercontent.com/57228346/81626877-2c738a80-93fd-11ea-9bd7-0644536cf130.jpg)
 <br>
-<p align="justify"> The two sample t-test is one of the most used statistical procedures. Its purpose is to test the hypothesis that the means of two groups are the same. The test assumes that the variable in question is normally distributed in two groups. When this assumption is in doubt, the non-parametric Wilcoxon-Mann-Whitney (or rank sum ) test is sometimes suggested as an alternative to the t-test (e.g. the Wikipedia page on the t-test), which doesn't rely on distributional assumptions. 
+<p align="justify"> The two-sample t-test is one of the most used statistical procedures. Its purpose is to test the hypothesis that the means of two groups are the same. The test assumes that the variable in question is normally distributed in two groups. When this assumption is in doubt, the non-parametric Wilcoxon-Mann-Whitney (or rank-sum ) test is sometimes suggested as an alternative to the t-test (e.g. the Wikipedia page on the t-test), which doesn't rely on distributional assumptions. 
 
 <br>
-U-Test is to be used as an alternative to the two sample t-test (for example because the normality assumption made by the latter is in doubt), it would seem a reasonable requirement that it ought to be testing the same 'thing'. What null and alternative hypotheses is U-Test testing? Although papers or books may present a single set of hypotheses, it turns out the WMW test is valid under a range of different sets of possible null and alternative hypotheses.But the commonly stated hypotheses are that the distributions in the two groups are the same (null) vs that the probability that a random observation from group 1 exceeds a random observation from group 2 differs from 0.5 (under the null this probability is 0.5).
+U-Test is to be used as an alternative to the two-sample t-test (for example because the normality assumption made by the latter is in doubt), it would seem a reasonable requirement that it ought to be testing the same 'thing'. What null and alternative hypotheses is U-Test testing? Although papers or books may present a single set of hypotheses, it turns out the WMW test is valid under a range of different sets of possible null and alternative hypotheses.But the commonly stated hypotheses are that the distributions in the two groups are the same (null) vs that the probability that a random observation from group 1 exceeds a random observation from group 2 differs from 0.5 (under the null this probability is 0.5).
 </p>
 
 ## Functionality:
 
-* It is non parametric test equivalent of independent T-Test
+* It is non-parametric test equivalent of independent T-Test
 * Unlike t-test, this test compares independent groups/samples by rank test. 
-* Let's take a sample data of two groups 'Sales' person and 'Manager' person <br> (Figure-1) and categorise them in ranks based on their salary{in contrast to t-test number of data-points in groups are not equal}.
+* Let's take a sample data of two groups 'Sales' person and 'Manager' person <br> (Figure-1) and categorize them in ranks based on their salary{in contrast to t-test number of data-points in groups are not equal}.
 * And order them with respect to their ranks (Figure-2).
 
 <br>
@@ -27,9 +29,9 @@ U-Test is to be used as an alternative to the two sample t-test (for example bec
 
 <br>
 
-* U-Statistics is applied on this data to check the comparison of two groups with respect to their salaries in terms of rank.
+* U-Statistics is applied to this data to check the comparison of two groups with respect to their salaries in terms of rank.
   * Where U-stat states, Degree of overlap in ranks between the two groups.
-  * Bigger U-value is bigger overlap between groups and vice versa.
+  * Bigger U-value gives a bigger overlap between groups and vice versa.
 
 <br>
 
@@ -41,10 +43,10 @@ U-Test is to be used as an alternative to the two sample t-test (for example bec
 
 ## Calculation of U: 
 
-* We calculate 'sum of ranks' and 'mean rank' according to position of person (Figure-4).
-* And underline the group with less value of 'sum of ranks',In this case it is 'Sales'
+* We calculate 'sum of ranks' and 'mean rank' according to the position of the person (Figure-4).
+* And underline the group with less value of 'sum of ranks', in this case it is 'Sales'
 * Now for each data point in that group, add up how many data-points in that group are smaller in rank.
-* To understand last point there are 3 different figures. Where first is with data used for this statement other two are for general understanding.
+* To understand the last point there are 3 different figures. Where first is with data used for this statement the other two are for general understanding.
 
 
 <br>
@@ -75,4 +77,3 @@ U-Test is to be used as an alternative to the two sample t-test (for example bec
 
 
 <br>
-
