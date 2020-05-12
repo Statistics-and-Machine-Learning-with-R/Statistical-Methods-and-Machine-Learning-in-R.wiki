@@ -1,12 +1,12 @@
 WELCOME to R, The language of Data-Science. R is by far the most interactive language for Statistical use in Data Science and with approx. 50% more use than PYTHON. 
-It is very easy language in use and specially if you want to execute statistical tasks.
+It is a very easy language in use and especially if you want to execute statistical tasks.
 
 
 
 We will install R in two simple steps which are described below 
 
 
-# STEPS-1 (Install R)
+# STEP-1 (Install R)
 * Open the link (https://www.r-project.org/)
 * Goto --> Download R as prescribed 
 
