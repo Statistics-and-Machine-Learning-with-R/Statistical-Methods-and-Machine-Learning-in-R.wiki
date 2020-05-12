@@ -13,7 +13,7 @@ Analysis of Variance (ANOVA) is a parametric statistical technique used to compa
 
 <br>
 
-## Key of Assumptions 
+## Assumptions 
 
 
 The use of this parametric statistical technique involves certain key assumptions, including the following:
