@@ -1,13 +1,18 @@
 ## Analysis of Variance
 
-![ANOVA](https://user-images.githubusercontent.com/57228346/81616394-ab5bc980-93e3-11ea-9d0c-46f0ee132139.png)
+![ANOVA](https://user-images.githubusercontent.com/57228346/81624436-7016c600-93f6-11ea-923f-5096a14a77d0.png)
 
 
 Analysis of Variance (ANOVA) is a parametric statistical technique used to compare datasets. It is similar in application to techniques such as t-test and z-test, in that it is used to compare means and the relative variance between them. However, analysis of variance (ANOVA) is best applied where more than 2 populations or samples are meant to be compared.
 
 <br>
 
+![Anova 1](https://user-images.githubusercontent.com/57228346/81623676-7efc7900-93f4-11ea-8c93-98be4cf77ef2.png)
+
+<br>
+
 ## Key of Assumptions 
+
 
 The use of this parametric statistical technique involves certain key assumptions, including the following:
 
@@ -30,3 +35,15 @@ If particular data follows the above assumptions, then the analysis of variance 
 5. Calculate the **mean square of error**. This is denoted **MSE = SSE/(n - m)**.
 6. Calculate the **mean square of treatment**. This is denoted **MST = SST/m - `1**.
 7. Calculate the **F statistic**. This is the ratio of the two mean squares that we calculated. So **F = MST/MSE**.
+
+<br>
+
+## Points to consider
+
+Balanced experiments (those with an equal sample size for each treatment) are relatively easy to interpret; Unbalanced experiments offer more complexity. For single-factor (one-way) ANOVA, the adjustment for unbalanced data is easy, but the unbalanced analysis lacks both robustness and power.  The simplest techniques for handling unbalanced data restore balance by either throwing out data or by synthesizing missing data. More complex techniques use regression.
+
+ANOVA is (in part) a test of statistical significance. The American Psychological Association (and many other organizations) holds the view that simply reporting statistical significance is insufficient and that reporting confidence bounds is preferred.
+
+While ANOVA is conservative (in maintaining a significance level) against multiple comparisons in one dimension, it is not conservative against comparisons in multiple dimensions.
+
+A common mistake is to use an ANOVA (or Kruskal–Wallis) for analysis of ordered groups, e.g. in time sequence (changes over months), in disease severity (mild, moderate, severe), or in distance from a set point (10 km, 25 km, 50 km). Data in three or more ordered groups that are defined by the researcher should be analyzed by Linear Trend Estimation.
