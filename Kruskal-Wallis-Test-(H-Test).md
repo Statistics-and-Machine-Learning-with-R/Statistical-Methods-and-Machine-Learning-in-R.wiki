@@ -69,16 +69,11 @@ H = 6.72
 
 **6. Compare the H value from Step 4 to the critical chi-square value from Step 5. If the critical chi-square value is less than the H statistic, reject the null hypothesis that the medians are equal. If the chi-square value is not less than the H statistic, there is not enough evidence to suggest that the medians are unequal.** <br> In this case, 5.9915 is less than 6.72, so you can reject the null hypothesis.
 
+<br>
 
+## Points to consider
 
-
-
-
-
-
-
-
-
+Since it is a non-parametric method, the Kruskal–Wallis test does not assume a normal distribution of the residuals, unlike the analogous one-way analysis of variance. If the researcher can make the assumptions of an identically shaped and scaled distribution for all groups, except for any difference in medians, then the null hypothesis is that the medians of all groups are equal, and the alternative hypothesis is that at least one population median of one group is different from the population median of at least one other group.
 
 
 
