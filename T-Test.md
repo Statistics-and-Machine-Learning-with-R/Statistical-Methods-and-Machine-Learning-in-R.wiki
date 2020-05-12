@@ -1,4 +1,7 @@
 ## What is T-Test:  
+
+![independent-samples-t-test_orig](https://user-images.githubusercontent.com/57228346/81626814-0cdc6200-93fd-11ea-9163-e9a379a2dfcd.jpg)
+
 <p align="justify">
 A t-test is a statistical hypothesis check which checks if two means/averages (of two groups) are reliably different from each other
 
