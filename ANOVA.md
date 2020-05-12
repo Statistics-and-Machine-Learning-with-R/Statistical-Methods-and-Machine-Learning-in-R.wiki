@@ -1,5 +1,7 @@
 ## Analysis of Variance
 
+![random-effects-anova_orig](https://user-images.githubusercontent.com/57228346/81627033-8aa06d80-93fd-11ea-8152-835ee99561cb.jpg)
+
 ![ANOVA](https://user-images.githubusercontent.com/57228346/81624436-7016c600-93f6-11ea-923f-5096a14a77d0.png)
 
 
