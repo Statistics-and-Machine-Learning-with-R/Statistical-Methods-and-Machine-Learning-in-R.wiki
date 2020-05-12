@@ -21,7 +21,7 @@ For example, you could use a Kruskal-Wallis H test to understand whether exam pe
 4.  In order to know how to interpret the results from a Kruskal-Wallis H test, you have to determine whether the distributions in each group (i.e., the distribution of scores for each group of the independent variable) have the same shape (which also means the same variability). To understand what this means, take a look at the diagram below:
 
 <p align="center">
-  <img width="900" height="350" src="https://user-images.githubusercontent.com/57228346/81627993-b91f4800-93ff-11ea-9692-4f49428f3268.png">
+  <img width="800" height="300" src="https://user-images.githubusercontent.com/57228346/81627993-b91f4800-93ff-11ea-9692-4f49428f3268.png">
 </p>
 
 
