@@ -23,4 +23,4 @@
 
 **Comparison of Multiple Groups**
 * [Analysis of Variance (ANOVA)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOVA)
-* [Kruskal-Wallis-Test (H-Test)]()
+* [Kruskal-Wallis-Test (H-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Kruskal-Wallis-Test-(H-Test))
