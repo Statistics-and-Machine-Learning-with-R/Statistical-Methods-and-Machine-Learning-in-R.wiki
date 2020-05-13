@@ -14,8 +14,8 @@
 
 **Group Comparison of Variables within 2 Groups**
 * [Student's T-Test (T-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test)
-   * [t test1]()
 * [Mann-Whitney U Test (U-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
+* [Implementation in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Implementation-of-T---Test-and-U---Test-in-R)
 
 **Group Comparison of Multivariate Data**
 * [Analysis of Similarities (ANOSIM)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOSIM)
