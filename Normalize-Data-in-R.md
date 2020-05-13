@@ -16,8 +16,7 @@
 
 ## Methods: 
 
-* Standardization: Transforming data into a z-score or t-score i.e. transform data to have a mean of 0 and standard deviation of 1
-![Standardization](https://user-images.githubusercontent.com/57228346/81780632-23ff7a80-94f7-11ea-9912-708f71d17c2a.png)
+* Standardization: Transforming data into a z-score or t-score i.e. transform data to have a mean of 0 and standard deviation of 1 <br> ![Standardization](https://user-images.githubusercontent.com/57228346/81780632-23ff7a80-94f7-11ea-9912-708f71d17c2a.png)
 
 * Feature Scaling: Rescaling data to have values between 0 & 1 <br> <img width = "360" img height = "150" src = https://user-images.githubusercontent.com/57228346/81780678-3aa5d180-94f7-11ea-83d1-ddba9fd32606.png>
 
