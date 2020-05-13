@@ -27,4 +27,6 @@
 ## Visualization
 **BOX PLOT and SCATTER PLOT of our results**
 
-![BoxPlot(T vs U)](https://user-images.githubusercontent.com/57228346/81773727-468a9700-94e9-11ea-88b7-e8c5728ab98b.png)![Scatter_plot(P vs U)](https://user-images.githubusercontent.com/57228346/81773917-af720f00-94e9-11ea-907f-2575e4e42cc4.png)
+<img align="left" img width="400" height="400" src="https://user-images.githubusercontent.com/57228346/81773727-468a9700-94e9-11ea-88b7-e8c5728ab98b.png">
+<img align="right" img width="400" height="400" src="https://user-images.githubusercontent.com/57228346/81773917-af720f00-94e9-11ea-907f-2575e4e42cc4.png">
+
