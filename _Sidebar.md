@@ -2,8 +2,9 @@
 * [Home](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki )
 
 **Programming Language R**
-* [WHAT IS R and WHY R?](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-R-and-Why-R)
-* [Install R and R-Studio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio )
+* [WHAT IS R & WHY R?](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-R-and-Why-R)
+* [Install R & R-Studio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio )
+* [Data Types in R & Their Modes](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Data-Types-in-R-and-their-Modes)
 
 **User-Interface**
 * [What is Shiny](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-Shiny/_edit)
