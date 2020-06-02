@@ -26,5 +26,5 @@
 
 ## Visualization
 
-<img width="300" height="250" src="https://user-images.githubusercontent.com/57228346/81775970-2e694680-94ee-11ea-98ac-302103a46c73.png">
-<img width="350" height="250" src="https://user-images.githubusercontent.com/57228346/81775997-3b863580-94ee-11ea-99c1-4a2baf5da134.png">
+<img width="400" height="300" src="https://user-images.githubusercontent.com/57228346/81775970-2e694680-94ee-11ea-98ac-302103a46c73.png">
+<img width="400" height="300" src="https://user-images.githubusercontent.com/57228346/81775997-3b863580-94ee-11ea-99c1-4a2baf5da134.png">
