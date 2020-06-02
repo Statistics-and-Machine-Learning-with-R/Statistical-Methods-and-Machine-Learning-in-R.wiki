@@ -7,7 +7,8 @@
 * [Data Types & Their Modes](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Data-Types-in-R-and-their-Modes)
 * [Reading and Writing Data](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Reading--and-Writing-Data-in-R)
 
-**[R Packages](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/R-Packages)**
+**R Packages**
+* [What are packages?](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/R-Packages)
 * [tidyr](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/tidyr)
 
 
