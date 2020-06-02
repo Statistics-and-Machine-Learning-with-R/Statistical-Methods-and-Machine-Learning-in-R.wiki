@@ -2,7 +2,7 @@
 * [Home](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki )
 
 **Programming Language R**
-* [WHAT IS R?  WHY R?](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-R-and-Why-R)
+* [WHAT IS R? <br> WHY R?](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-R-and-Why-R)
 * [Install R & R-Studio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio )
 * [Data Types & Their Modes](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Data-Types-in-R-and-their-Modes)
 * [Reading and Writing Data](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Reading--and-Writing-Data-in-R)
