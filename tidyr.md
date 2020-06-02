@@ -10,28 +10,79 @@ The opposite of tidy data is messy data, which corresponds to any other arrangem
 
 ![Tidy Data](https://user-images.githubusercontent.com/57228346/83544807-c1e6d380-a4fe-11ea-95be-fc6ff1d88d89.png)
 
+<br>
 
 ## Package to Manipulate Tidy-Data? (Tidyr)
 
 Organize (or reshape) your data in order to make the analysis easier. This process is called tidying your data. 
-* gather(): gather (collapse) columns into rows
-* spread(): spread rows into columns.
-* separate(): separate one column into multiple
-* unite(): unite multiple columns into one
+* **gather()**: gather (collapse) columns into rows
+* **spread()**: spread rows into columns.
+* **separate()**: separate one column into multiple
+* **unite()**: unite multiple columns into one
 
-<img width="500" alt="Screenshot 2020-04-14 at 2 28 22 PM" src="https://user-images.githubusercontent.com/57228346/83545150-19853f00-a4ff-11ea-827b-bc0d491d3911.png">
+<img width="450" alt="Screenshot 2020-04-14 at 2 28 22 PM" src="https://user-images.githubusercontent.com/57228346/83545150-19853f00-a4ff-11ea-827b-bc0d491d3911.png">
+
+<br>
 
 
 ## Implementing tidyr
 
-**Installing** :
+* **Installing** :
 install.packages("tidyr")
 
-**Loading** :
+* **Loading** :
 library("tidyr")
 
-**Load-Dataset** :
+* **Load-Dataset** :
 my-data <- USArrests[c(1, 10, 20, 30),  ]    # [c(1,10,20,30), ] means specific rows and all columns
 
-![tidyr data 1](https://user-images.githubusercontent.com/57228346/83545902-2eae9d80-a500-11ea-8a24-0b479db336cc.png)
+<img width="450" alt="Screenshot 2020-04-14 at 2 28 22 PM" src="https://user-images.githubusercontent.com/57228346/83545902-2eae9d80-a500-11ea-8a24-0b479db336cc.png">
 
+***
+
+* **Row names are states, so let’s use the function cbind() to add a column named “state”** 
+* **In the data. This will make the data tidy and the analysis easier.**
+
+My_data <- cbind(state = rownames(my_data), my_data)
+
+my_data
+
+<img width="450" alt="Screenshot 2020-04-14 at 2 28 22 PM" src="https://user-images.githubusercontent.com/57228346/83546809-8ef20f00-a501-11ea-9076-f977d2c58b21.png">
+
+
+***
+
+## gather()
+
+### collapse columns into rows [Replacement of MELT(reshape2)]
+
+
+Simplified format:
+			gather(data, key, value, ...)
+
+                        data: A data frame
+                        key: Names of key
+                        value: Value columns to create in output
+                        …: Specification of columns to gather. 
+                        Allowed values are: variable names
+
+* if you want to select all variables between a and e, use a:e
+* if you want to exclude a column name y use -y
+* for more options, see: dplyr::select()
+
+<br>
+
+## spread()
+
+### spread two columns into multiple columns [Replacement of CAST(reshape2)]
+
+### Features:
+* The function spread() does the reverse of gather(). 
+* It takes two columns (key and value) and  Spreads into multiple columns. It produces a “wide” data format from a “long” one.
+
+Simplified format:
+		gather(data, key, value, ...)
+
+                data: A data frame
+                key: The (unquoted) name of the column whose values will be used as column headings                                 		 
+                value: The (unquoted) names of the column whose values will populate the cells
