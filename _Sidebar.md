@@ -8,7 +8,7 @@
 * [Reading and Writing Data](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Reading--and-Writing-Data-in-R)
 
 **[R Packages](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/R-Packages)**
-* [tidyr]
+* [tidyr](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/tidyr)
 
 
 **User-Interface**
