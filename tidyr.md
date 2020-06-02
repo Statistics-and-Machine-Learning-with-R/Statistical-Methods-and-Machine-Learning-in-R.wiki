@@ -36,7 +36,7 @@ library("tidyr")
 * **Load-Dataset** :
 my-data <- USArrests[c(1, 10, 20, 30),  ]    # [c(1,10,20,30), ] means specific rows and all columns
 
-<img width="450" alt="Screenshot 2020-04-14 at 2 28 22 PM" src="https://user-images.githubusercontent.com/57228346/83545902-2eae9d80-a500-11ea-8a24-0b479db336cc.png">
+<img width="400" alt="Screenshot 2020-04-14 at 2 28 22 PM" src="https://user-images.githubusercontent.com/57228346/83545902-2eae9d80-a500-11ea-8a24-0b479db336cc.png">
 
 ***
 
@@ -47,17 +47,15 @@ My_data <- cbind(state = rownames(my_data), my_data)
 
 my_data
 
-<img width="450" alt="Screenshot 2020-04-14 at 2 28 22 PM" src="https://user-images.githubusercontent.com/57228346/83546809-8ef20f00-a501-11ea-9076-f977d2c58b21.png">
+<img width="400" alt="Screenshot 2020-04-14 at 2 28 22 PM" src="https://user-images.githubusercontent.com/57228346/83546809-8ef20f00-a501-11ea-9076-f977d2c58b21.png">
 
 
 ***
 
-## gather()
-
-### collapse columns into rows [Replacement of MELT(reshape2)]
+## gather() : collapse columns into rows [Replacement of MELT(reshape2)]
 
 
-Simplified format:
+**Simplified format:**
 			gather(data, key, value, ...)
 
                         data: A data frame
@@ -72,17 +70,50 @@ Simplified format:
 
 <br>
 
-## spread()
-
-### spread two columns into multiple columns [Replacement of CAST(reshape2)]
+## spread() : spread two columns into multiple columns [Replacement of CAST(reshape2)]
 
 ### Features:
 * The function spread() does the reverse of gather(). 
 * It takes two columns (key and value) and  Spreads into multiple columns. It produces a “wide” data format from a “long” one.
 
-Simplified format:
+**Simplified format:**
 		gather(data, key, value, ...)
 
                 data: A data frame
-                key: The (unquoted) name of the column whose values will be used as column headings                                 		 
+                key: The (unquoted) name of the column whose values will be used as column headings            
                 value: The (unquoted) names of the column whose values will populate the cells
+                …: Specification of columns to gather. 
+                Allowed values are: variable names
+
+<br>
+
+
+## unite() : Unite multiple columns into one
+
+The function unite() takes multiple columns and paste them together into one.
+
+
+**Simplified format:**
+                          unite(data, col, ..., sep = "_")
+  
+                          data: A data frame
+                          col: The new (unquoted) name of column to add.
+                          sep: Separator to use between values
+                          …: Specification of columns to gather. 
+                          Allowed values are: variable names
+
+<br>
+
+## separate() : separate one column into multiple
+
+The function sperate() is the reverse of unite(). It takes values inside a single character column and separates them into multiple columns.   
+
+
+**Simplified format:**
+
+                separate(data, col, into, sep = "[^[:alnum:]]+")
+    
+                data: A data frame
+                col: Unquoted column names
+                into: Character vector specifying the names of new variables to be created.
+                sep: Separator between columns:
