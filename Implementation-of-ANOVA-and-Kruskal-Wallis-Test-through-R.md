@@ -12,15 +12,19 @@
 
 **1. [Install R and RStudio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio)**
 
-**2. After you have set up your RStudio, you can get our R script for ANOVA and Kruskal-Wallis-Test [here](https://github.com/Rizvix0/DE_Project_MetaProtStat/blob/master/RScripts/ANOVA%20and%20Kruskal%20Wallis%20Test)**
+**2. After you have set up your RStudio, you can get our R script for ANOVA and Kruskal-Wallis-Test [here](https://github.com/Rizvix0/DE_Project_MetaProtStat/tree/master/RScripts)**
 
-**3. Open a new script in RStudio**
+**3. Right-click on the file to save as a .R file**
+
+### If there is a failure in Step 3, perform Step 4 & 5, otherwise proceed to Step 6
+
+**4. Open a new script in RStudio**
 
 ![Opening R script](https://user-images.githubusercontent.com/57228346/81771963-ceba6d80-94e4-11ea-9627-42231e9d3e21.png)
 
-**4. From the R script that we have provided, copy the whole code and paste it in the new R script that you have created.**
+**5. From the R script that we have provided, copy the whole code and paste it in the new R script that you have created.**
 
-**5. Hit Run button**
+**6. Hit Run button**
 
 <br>
 
