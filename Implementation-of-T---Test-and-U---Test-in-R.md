@@ -14,13 +14,17 @@
 
 **2. After you have set up your RStudio, you can get our R script for T-Test and U-Test from [here](https://github.com/Rizvix0/DE_Project_MetaProtStat/tree/master/RScripts)**
 
-**3. Open a new script in RStudio**
+**3. Right-click on the file to save as a .R file**
+
+### If there is a failure in Step 3, perform Step 4 & 5, otherwise proceed to Step 6
+
+**4. Open a new script in RStudio**
 
 ![Opening R script](https://user-images.githubusercontent.com/57228346/81771963-ceba6d80-94e4-11ea-9627-42231e9d3e21.png)
 
-**4. From the R script that we have provided, copy the whole code and paste it in the new R script that you have created.**
+**5. From the R script that we have provided, copy the whole code and paste it in the new R script that you have created.**
 
-**5. Hit Run button**
+**6. Hit Run button**
 
 <br>
 
