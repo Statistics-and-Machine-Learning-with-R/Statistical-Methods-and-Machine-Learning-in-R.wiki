@@ -1,5 +1,4 @@
 ***
-
 * FAQ
   - [R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Frequently-Asked-Questions-on-R)
   - [Normalization]()
