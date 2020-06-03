@@ -17,7 +17,8 @@
 * [Official Website](https://shiny.rstudio.com/) 
 
 **Normalization**
-* [Normalize Data in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalize-Data-in-R)
+* [Normalization](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalization)
+* [Implementation in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Implementation-of-Normalization-in-R)
 
 
 **Group Comparison of Variables within 2 Groups**
