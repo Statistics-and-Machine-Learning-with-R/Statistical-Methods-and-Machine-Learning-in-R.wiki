@@ -12,7 +12,7 @@
 
 **1. [Install R and RStudio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio)**
 
-**2. After you have set up your RStudio, you can get our R script for T-Test and U-Test from [here](https://github.com/Rizvix0/DE_Project_MetaProtStat/blob/master/RScripts/T-Test%20and%20U-Test)**
+**2. After you have set up your RStudio, you can get our R script for T-Test and U-Test from [here](https://github.com/Rizvix0/DE_Project_MetaProtStat/tree/master/RScripts)**
 
 **3. Open a new script in RStudio**
 
