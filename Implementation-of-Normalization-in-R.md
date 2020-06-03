@@ -14,7 +14,7 @@
 
 **2. After you have set up your RStudio, you can get our R script for Normalization from [here](https://github.com/Rizvix0/DE_Project_MetaProtStat/tree/master/RScripts)**
 
-**3. Right-click on the file to save as a .R file
+**3. Right-click on the file to save as a .R file**
 
 ### If there is a failure in Step 3, perform Step 4 & 5, otherwise proceed to Step 5
 
