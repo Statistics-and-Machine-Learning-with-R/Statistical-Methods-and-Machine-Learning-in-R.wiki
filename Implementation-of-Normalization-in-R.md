@@ -16,7 +16,7 @@
 
 **3. Right-click on the file to save as a .R file**
 
-### If there is a failure in Step 3, perform Step 4 & 5, otherwise proceed to Step 5
+### If there is a failure in Step 3, perform Step 4 & 5, otherwise proceed to Step 6
 
 **4. Open a new script in RStudio**
 
