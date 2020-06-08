@@ -81,7 +81,7 @@ my_data
 		              spread(data, key, value, ...)
 
                           data: A data frame
-                          key: The (unquoted) name of the column whose values will be used as column headings            
+                          key: The (unquoted) name of the column whose values will be used as column headings
                           value: The (unquoted) names of the column whose values will populate the cells
                           …: Specification of columns to gather. 
                           Allowed values are: variable names
