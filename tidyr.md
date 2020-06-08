@@ -54,9 +54,9 @@ my_data
 
 ## gather() : collapse columns into rows [Replacement of MELT(reshape2)]
 
-
 **Simplified format:**
-			gather(data, key, value, ...)
+
+		            gather(data, key, value, ...)
 
                         data: A data frame
                         key: Names of key
@@ -77,23 +77,23 @@ my_data
 * It takes two columns (key and value) and  Spreads into multiple columns. It produces a “wide” data format from a “long” one.
 
 **Simplified format:**
-		gather(data, key, value, ...)
 
-                data: A data frame
-                key: The (unquoted) name of the column whose values will be used as column headings            
-                value: The (unquoted) names of the column whose values will populate the cells
-                …: Specification of columns to gather. 
-                Allowed values are: variable names
+		              spread(data, key, value, ...)
+
+                          data: A data frame
+                          key: The (unquoted) name of the column whose values will be used as column headings            
+                          value: The (unquoted) names of the column whose values will populate the cells
+                          …: Specification of columns to gather. 
+                          Allowed values are: variable names
 
 <br>
 
 
-## unite() : Unite multiple columns into one
-
-The function unite() takes multiple columns and paste them together into one.
+## unite() : The function unite() takes multiple columns and paste them together into one.
 
 
 **Simplified format:**
+
                           unite(data, col, ..., sep = "_")
   
                           data: A data frame
@@ -104,14 +104,12 @@ The function unite() takes multiple columns and paste them together into one.
 
 <br>
 
-## separate() : separate one column into multiple
-
-The function sperate() is the reverse of unite(). It takes values inside a single character column and separates them into multiple columns.   
+## separate() : separate one column into multiple : The function sperate() is the reverse of unite(). It takes values inside a single character column and separates them into multiple columns.   
 
 
 **Simplified format:**
 
-                separate(data, col, into, sep = "[^[:alnum:]]+")
+                separate(data, col, into, sep = "_")
     
                 data: A data frame
                 col: Unquoted column names
