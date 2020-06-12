@@ -12,7 +12,7 @@ The opposite of tidy data is messy data, which corresponds to any other arrangem
 
 <br>
 
-## Package to Manipulate Tidy-Data? (Tidyr)
+## Package to Manipulate Tidy-Data: tidyr()
 
 Organize (or reshape) your data in order to make the analysis easier. This process is called tidying your data. 
 * **gather()**: gather (collapse) columns into rows
@@ -25,7 +25,7 @@ Organize (or reshape) your data in order to make the analysis easier. This proce
 <br>
 
 
-## Implementing tidyr
+## Implementing tidyr()
 
 * **Installing** :
 install.packages("tidyr")
