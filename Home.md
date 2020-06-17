@@ -20,5 +20,8 @@ The aim of this project is to develop an R-based bioinformatic workflow consisti
 <img width="200" alt="Screenshot 2020-04-14 at 2 36 17 PM" src="https://user-images.githubusercontent.com/49519053/79225642-561cae80-7e5d-11ea-9e87-4c2aa3dcec51.png">
 
 
+<br>
+
+![Overview_V4 (1)](https://user-images.githubusercontent.com/57228346/84870615-d2ab5380-b07f-11ea-8590-e0a901acf583.png)
 
  
