@@ -1,6 +1,7 @@
 ****Wiki****
 * [Home](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki )
 
+## Statistical Tool R
 **Programming Language R**
 * [WHAT IS R? <br> WHY R?](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-R-and-Why-R)
 * [Install R & R-Studio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio )
@@ -11,16 +12,16 @@
 * [What are packages?](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/R-Packages)
 * [tidyr](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/tidyr)
 
-
 **User-Interface**
 * [What is Shiny](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-Shiny/_edit)
 * [Official Website](https://shiny.rstudio.com/) 
 
+## Data Pre-processing
 **Normalization**
 * [Normalization](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalization)
 * [Implementation in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Implementation-of-Normalization-in-R)
 
-
+## Checking for Significant Differences
 **Group Comparison of Variables within 2 Groups**
 * [Student's T-Test (T-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test)
 * [Mann-Whitney U Test (U-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
@@ -34,3 +35,7 @@
 * [Analysis of Variance (ANOVA)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOVA)
 * [Kruskal-Wallis-Test (H-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Kruskal-Wallis-Test-(H-Test))
 * [Implementation in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Implementation-of-ANOVA-and-Kruskal-Wallis-Test-through-R)
+
+## Multivariate Methods
+* [Supervised Learning vs Unsupervised Learning]
+* [Classification & Ordination]()
