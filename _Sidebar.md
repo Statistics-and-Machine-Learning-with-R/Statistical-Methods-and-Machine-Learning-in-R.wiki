@@ -36,5 +36,5 @@
 * [Implementation in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Implementation-of-ANOVA-and-Kruskal-Wallis-Test-through-R)
 
 ## Multivariate Methods
-* [Supervised Learning vs Unsupervised Learning]
+* [Supervised Learning vs Unsupervised Learning]()
 * [Classification & Ordination]()
