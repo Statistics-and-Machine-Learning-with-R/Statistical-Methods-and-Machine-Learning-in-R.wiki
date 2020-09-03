@@ -37,5 +37,5 @@
 
 ## Multivariate Methods
 **Unsupervised Learning**
-* [Supervised Learning vs Unsupervised Learning]()
+* [Supervised Learning vs Unsupervised Learning](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Unsupervised-Learning)
 * [Classification & Ordination]()
