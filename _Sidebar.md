@@ -1,4 +1,4 @@
-# [Home](https://github.com/Rizvix0/Statistical Methods and Machine Learning in R)
+# [Home](https://github.com/Rizvix0/ Statistical Methods and Machine Learning in R/wiki)
 
 ## Statistical Tool R
 **Programming Language R**
