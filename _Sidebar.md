@@ -1,4 +1,4 @@
-# [Home](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki )
+# [Home](https://github.com/Rizvix0/Basic Statistical Methods in R/wiki )
 
 ## Statistical Tool R
 **Programming Language R**
