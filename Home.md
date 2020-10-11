@@ -1,4 +1,4 @@
- **Welcome to the DE_Project_MetaProtStat wiki!**
+ **Welcome to the Statistical Methods and Machine Learning in R wiki!**
 
 ## Project Description:
  
