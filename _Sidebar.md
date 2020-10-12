@@ -26,14 +26,14 @@
 * [Mann-Whitney U Test (U-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
 * [Implementation in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Implementation-of-T---Test-and-U---Test-in-R)
 
-**Group Comparison of Multivariate Data**
-* [Analysis of Similarities (ANOSIM)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOSIM)
-* [Permutational Multivariate  Analysis of Variance (PERMANOVA)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Permutational-Multivariate-Analysis-of-Variance)
-
 **Comparison of Multiple Groups**
 * [Analysis of Variance (ANOVA)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOVA)
 * [Kruskal-Wallis-Test (H-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Kruskal-Wallis-Test-(H-Test))
 * [Implementation in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Implementation-of-ANOVA-and-Kruskal-Wallis-Test-through-R)
+
+**Group Comparison of Multivariate Data**
+* [Analysis of Similarities (ANOSIM)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOSIM)
+* [Permutational Multivariate  Analysis of Variance (PERMANOVA)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Permutational-Multivariate-Analysis-of-Variance)
 
 ## Multivariate Methods
 **Unsupervised Learning**
