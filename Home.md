@@ -1,4 +1,4 @@
- **Welcome to the Statistical Methods and Machine Learning in R wiki!**
+ **Welcome to the Statistical Methods and Machine Learning in R!**
 
 ## Project Description:
  
