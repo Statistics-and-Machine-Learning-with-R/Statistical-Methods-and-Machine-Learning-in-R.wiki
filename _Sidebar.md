@@ -12,7 +12,7 @@
 * [tidyr](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/tidyr)
 
 **User-Interface**
-* [What is Shiny](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-Shiny/_edit)
+* [What is Shiny](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-Shiny)
 * [Official Website](https://shiny.rstudio.com/) 
 
 ## Data Pre-processing
