@@ -41,5 +41,5 @@
 * [Classification & Ordination]()
 
 **Supervised Learning**
-* [Decision Tree](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Unsupervised-Learning)
-* [Artificial Neural Networks](Link goes here)
+* [Decision Tree](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree/)
+* [Artificial Neural Networks](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree)
