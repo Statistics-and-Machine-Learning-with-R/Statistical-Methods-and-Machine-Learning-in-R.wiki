@@ -42,4 +42,4 @@
 
 **Supervised Learning**
 * [Decision Tree](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree/)
-* [Artificial Neural Networks](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree)
+* [Artificial Neural Networks](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Artificial-Neural-Network)
