@@ -41,5 +41,5 @@
 * [Classification & Ordination]()
 
 **Supervised Learning**
-* [Decision Tree] (Link goes here)
-* [Artificial Neural Networks] Link goes here)
+* [Decision Tree](Link goes here)
+* [Artificial Neural Networks](Link goes here)
