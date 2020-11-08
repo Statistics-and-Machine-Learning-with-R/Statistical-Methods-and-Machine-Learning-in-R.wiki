@@ -3,7 +3,7 @@
 ## Statistical Tool R
 **Programming Language R**
 * [WHAT IS R? <br> WHY R?](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-R-and-Why-R)
-* [Install R & R-Studio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio )
+* [Install R & R-Studio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio)
 * [Data Types & Their Modes](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Data-Types-in-R-and-their-Modes)
 * [Reading and Writing Data](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Reading--and-Writing-Data-in-R)
 
@@ -38,7 +38,7 @@
 ## Multivariate Methods
 **Unsupervised Learning**
 * [Supervised Learning vs Unsupervised Learning](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Unsupervised-Learning)
-* [Ordination & Clustering](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Ordination & Clustering)
+* [Ordination & Clustering](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Ordination-&-Clustering)
 
 **Supervised Learning**
 * [Decision Tree](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree/)
