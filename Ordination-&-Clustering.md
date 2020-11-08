@@ -80,7 +80,29 @@ Two important things that you should know about hierarchical clustering are:
 * The decision of merging two clusters is taken on the basis of closeness of these clusters. There are multiple metrics for deciding the closeness of two clusters :
 
 * Euclidean distance: ||a-b||2 = √(Σ(ai-bi))
-> Squared Euclidean distance: ||a-b||22 = Σ((ai-bi)2)
+* Squared Euclidean distance: ||a-b||22 = Σ((ai-bi)2)
 * Manhattan distance: ||a-b||1 = Σ|ai-bi|
 * Maximum distance:||a-b||INFINITY = maxi|ai-bi|
 * Mahalanobis distance: √((a-b)T S-1 (-b))   {where, s : covariance matrix}
+
+## Difference between K Means and Hierarchical clustering
+
+* Hierarchical clustering can’t handle big data well but K Means clustering can. This is because the time complexity of K Means is linear i.e. O(n) while that of hierarchical clustering is quadratic i.e. O(n2).
+
+* In K Means clustering, since we start with random choice of clusters, the results produced by running the algorithm multiple times might differ. While results are reproducible in Hierarchical clustering.
+
+* K Means is found to work well when the shape of the clusters is hyper spherical (like circle in 2D, sphere in 3D).
+
+* K Means clustering requires prior knowledge of K i.e. no. of clusters you want to divide your data into. But, you can stop at whatever number of clusters you find appropriate in hierarchical clustering by interpreting the dendrogram
+
+## Applications of Clustering
+
+Clustering has a large no. of applications spread across various domains. Some of the most popular applications of clustering are:
+
+* Recommendation engines
+* Market segmentation
+* Social network analysis
+* Search result grouping
+* Medical imaging
+* Image segmentation
+* Anomaly detection
