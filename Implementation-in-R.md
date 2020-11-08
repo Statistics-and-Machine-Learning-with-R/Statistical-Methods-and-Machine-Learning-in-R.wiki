@@ -12,7 +12,13 @@
 
 **1. [Install R and RStudio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio)**
 
-**2. After you have set up your RStudio, you can get our R script for Normalization from [here](https://github.com/Rizvix0/DE_Project_MetaProtStat/tree/master/RScripts)**
+**2. After you have set up your RStudio, you can get our R scripts from the following links** <br/>
+* [T-Test & U-Test]()
+* [ANOVA & Kruskal-Wallis-Test]()
+* [ANOSIM & PERMANOVA]()
+* [Clustering & Ordination]()
+* [Decision Tree]()
+* [Artificial Neural Network]()
 
 **3. Right-click on the file to save link as a .R file**
 
