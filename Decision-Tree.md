@@ -28,5 +28,9 @@ Entropy is the measure of randomness in the system.
 * Basically, overfitting refers  to a model which has learnt the training data so well, that it fails to work accurately on Validation Set. <Br/>
 * In actual, the model learns the noise and details of training data, hence, it negatively impacts  the performance of the model on new (test) data. <Br/>
 
+## TREE PRUNING
+* A Decision Tree is Pruned to reduce overfitting and attain better results. <Br/>
+* Pruning reduces the size of decision trees by removing parts of the tree that do not provide power to classify instances.<Br/>
+* At each stage of splitting the tree, we check the cross-validation error. If the error does not decrease significantly enough then we stop.
 
 
