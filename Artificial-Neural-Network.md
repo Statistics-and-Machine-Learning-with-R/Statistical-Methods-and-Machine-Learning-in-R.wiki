@@ -43,10 +43,14 @@ A hyperparameter is a setting that affects the structure or operation of the neu
 
 A perceptron is a binary classification algorithm modeled after the functioning of the human brain—it was intended to emulate the neuron. The perceptron, while it has a simple structure, has the ability to learn and solve very complex problems.
 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/Perceptron_1.png?raw=true)
 
 ### What is Multilayer Perceptron?
 
 A multilayer perceptron (MLP) is a group of perceptrons, organized in multiple layers, that can accurately answer complex questions. Each perceptron in the first layer (on the left) sends signals to all the perceptrons in the second layer, and so on. An MLP contains an input layer, at least one hidden layer, and an output layer.
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/Perceptron_2.png?raw=true)
+
 
 ### The Perceptron Learning Process
 
@@ -103,4 +107,19 @@ Here are a few common methods to avoid underfitting in a neural network:
 
 
 
+### The Difference Between Model Parameter and Hyperparameter
+
+* **A model parameter** is internal to learn your network and is used to make predictions in a production deep learning model. The objective of training is to learn the values of the model parameters.
+* **A hyperparameter** is an external parameter set by the operator of the neural network. For example, the number of iterations of training, the number of hidden layers, or the activation function. Different values of hyperparameters can have a major impact on the performance of the network.
+
+
+### List of Common Hyperparameters
+
+Hyperparameters related to neural network structure
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/HPP?raw=true)
+
+
+
+_For more details visit: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/ from where the above information is taken._ 
 
