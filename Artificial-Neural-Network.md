@@ -59,3 +59,48 @@ A multilayer perceptron (MLP) is a group of perceptrons, organized in multiple l
 4. The result of the step function is the output.
 
 
+### What is a Neural Network Activation Function?
+
+An activation function is a mathematical equation that determines the output of each element (perceptron or neuron) in the neural network. It takes in the input from each neuron and transforms it into an output, usually between one and zero or between -1 and one. Classic activation functions used in neural networks include the step function (which has a binary input), sigmoid and tanh. New activation functions, intended to improve computational efficiency, include ReLu and Swish.
+
+### Role of the Activation Function
+
+In a neural network, inputs, which are typically real values, are fed into the neurons in the network. Each neuron has a weight, and the inputs are multiplied by the weight and fed into the activation function.
+
+
+Each neuron’s output is the input of the neurons in the next layer of the network, and so the inputs cascade through multiple activation functions until eventually, the output layer generates a prediction. Neural networks rely on nonlinear activation functions—the derivative of the activation function helps the network learn through the backpropagation process.
+
+### Neural Network Bias
+
+In artificial neural networks, the word bias has two meanings:
+
+* It can mean a bias neuron, which is part of the structure of the neural network
+* It can mean bias as a statistical concept, which reflects how well the network is able to generate predictions based on the training samples you provide.
+
+**The bias neuron** In each layer of the neural network, a bias neuron is added, which simply stores a value of 1. The bias neuron makes it possible to move the activation function left, right, up, or down on the number graph. Without a bias neuron, each neuron takes the input and multiplies it by its weight, without adding anything to the activation equation. This means, for example, it is not possible to input a value of zero and generate an output of two. In many cases it’s necessary to move the entire activation function to the left or to the right, upwards or downwards, to generate the required output values; the bias neuron makes this possible.
+
+### Overfitting and Underfitting in Neural Networks
+
+**Overfitting **happens when the neural network is good at learning its training set, but is not able to generalize its predictions to additional, unseen examples. This is characterized by low bias and high variance. **Underfitting **happens when the neural network is not able to accurately predict for the training set, not to mention for the validation set. This is characterized by high bias and high variance.
+
+### Methods to Avoid Overfitting
+
+Here are a few common methods to avoid overfitting in neural networks:
+
+* **Retraining neural networks******—running the same model on the same training set but with different initial weights, and selecting the network with the best performance.
+* **Early stopping**—training the network, monitoring the error on the validation set after each iteration, and stopping training when the network starts to overfit the data.
+* **Regularization**—adding a term to the error function equation, intended to decrease the weights and biases, smooth outputs and make the network less likely to overfit.
+* **Tuning performance ratio**—similar to regularization, but using a parameter that defines by how much the network should be regularized.
+* **Dropout**—randomly “kill” a certain percentage of neurons in every training iteration. This ensures some information learned is randomly removed, reducing the risk of overfitting.
+
+### Methods to Avoid Underfitting
+
+Here are a few common methods to avoid underfitting in a neural network:
+
+* **Adding neuron layers or inputs**—adding neuron layers, or increasing the number of inputs and neurons in each layer, can generate more complex predictions and improve the fit of the model
+* **Adding more training samples or improving quality**—the more training samples you feed into the network, and the better they represent the variance in the real population, the better the network will perform.
+* **Decreasing regularization parameter**—regularization can be overdone. By using a regularization performance parameter, you can learn the optimal degree of regularization, which can help the model better fit the data.
+
+
+
+
