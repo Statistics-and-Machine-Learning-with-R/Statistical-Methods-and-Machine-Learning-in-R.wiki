@@ -20,14 +20,13 @@
 * [Decision Tree]()
 * [Artificial Neural Network]()
 
-**3. Right-click on the file to save link as a .R file**
-
-### If there is a failure in Step 3, perform Step 4 & 5, otherwise proceed to Step 6
+**3. Right-click on the file to save the link as a .R file**
+_If there is a failure in Step 3, perform Step 4 & 5, otherwise, proceed to Step 6_
 
 **4. Open a new script in RStudio**
 
 ![Opening R script](https://user-images.githubusercontent.com/57228346/81771963-ceba6d80-94e4-11ea-9627-42231e9d3e21.png)
 
-**5. From the R script that we have provided, copy the whole code and paste it in the new R script that you have created.**
+**5. From the R script that we have provided, copy the whole code and paste it into the new R script that you have created.**
 
 **6. Hit Run button**
