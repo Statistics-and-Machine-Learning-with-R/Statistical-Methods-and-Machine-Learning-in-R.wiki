@@ -38,7 +38,7 @@
 ## Multivariate Methods
 **Unsupervised Learning**
 * [Supervised Learning vs Unsupervised Learning](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Unsupervised-Learning)
-* [Classification & Ordination]()
+* [Ordination & Clustering](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Ordination & Clustering)
 
 **Supervised Learning**
 * [Decision Tree](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree/)
