@@ -47,7 +47,7 @@ K means is an iterative clustering algorithm that aims to find local maxima in e
 
 1. Specify the desired number of clusters K : Let us choose k=2 for these 5 data points in 2-D space.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/KM_1.webp?raw=true)
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; ![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/KM_1.webp?raw=true)
 
 2. Randomly assign each data point to a cluster : Let’s assign three points in cluster 1 shown using red color and two points in cluster 2 shown using grey color.
 
@@ -63,7 +63,7 @@ K means is an iterative clustering algorithm that aims to find local maxima in e
 
 5. Re-compute cluster centroids : Now, re-computing the centroids for both the clusters.
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/KM_5.webp?raw=true)
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/KM_5.webp?raw=true)
 
 6. Repeat steps 4 and 5 until no improvements are possible : Similarly, we’ll repeat the 4th and 5th steps until we’ll reach global optima. When there will be no further switching of data points between two clusters for two successive repeats. It will mark the termination of the algorithm if not explicitly mentioned.
 
