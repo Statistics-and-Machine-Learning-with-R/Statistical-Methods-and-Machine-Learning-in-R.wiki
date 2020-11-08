@@ -42,4 +42,4 @@
 * [Decision Tree](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree/)
 * [Artificial Neural Networks](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Artificial-Neural-Network)
 
-## [Implementation of above algorithms in R](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Implementation-of-Normalization-in-R)
+## [Implementation of above algorithms in R](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Implementation-in-R)
