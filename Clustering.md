@@ -63,7 +63,6 @@ At the bottom, we start with 25 data points, each assigned to separate clusters.
 
 The decision of the no. of clusters that can best depict different groups can be chosen by observing the dendrogram. The best choice of the no. of clusters is the no. of vertical lines in the dendrogram cut by a horizontal line that can transverse the maximum distance vertically without intersecting a cluster.
 
-
 Two important things that you should know about hierarchical clustering are:
 
 * This algorithm has been implemented above using a bottom-up approach. It is also possible to follow a top-down approach starting with all data points assigned in the same cluster and recursively performing splits till each data point is assigned a separate cluster.
@@ -75,6 +74,10 @@ Two important things that you should know about hierarchical clustering are:
 * Manhattan distance: ||a-b||1 = Σ|ai-bi|
 * Maximum distance:||a-b||INFINITY = maxi|ai-bi|
 * Mahalanobis distance: √((a-b)T S-1 (-b))   {where, s : covariance matrix}
+
+## Linkage Criteria for Hierarchical Clustering
+![Linkage Criterion](https://user-images.githubusercontent.com/57228346/98470499-47755a80-21e6-11eb-8383-66ef7e4c6ca8.jpg)
+![Linkage](https://user-images.githubusercontent.com/57228346/98470537-82778e00-21e6-11eb-8d44-09dae680c9b4.jpg)
 
 ## Difference between K Means and Hierarchical clustering
 
