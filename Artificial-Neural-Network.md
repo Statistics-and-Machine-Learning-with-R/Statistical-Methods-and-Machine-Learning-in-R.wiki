@@ -93,7 +93,7 @@ In artificial neural networks, the word bias has two meanings:
 
 ### Overfitting and Underfitting in Neural Networks
 
-**Overfitting **happens when the neural network is good at learning its training set, but is not able to generalize its predictions to additional, unseen examples. This is characterized by low bias and high variance. **Underfitting **happens when the neural network is not able to accurately predict for the training set, not to mention for the validation set. This is characterized by high bias and high variance.
+**Overfitting** happens when the neural network is good at learning its training set, but is not able to generalize its predictions to additional, unseen examples. This is characterized by low bias and high variance. **Underfitting **happens when the neural network is not able to accurately predict for the training set, not to mention for the validation set. This is characterized by high bias and high variance.
 
 ### Methods to Avoid Overfitting
 
