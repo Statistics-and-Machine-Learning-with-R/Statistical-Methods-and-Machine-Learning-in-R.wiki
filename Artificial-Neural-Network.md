@@ -2,6 +2,8 @@
 
 Artificial Neural Networks (ANN) is a supervised learning system built of a large number of simple elements, called neurons or perceptrons. Each neuron can make simple decisions, and feeds those decisions to other neurons, organized in interconnected layers. Together, the neural network can emulate almost any function, and answer practically any question, given enough training samples and computing power.
 
+![](doc/images/ANN.1.png)
+
 ## Artificial Neural Network Concepts:
 
 Here is a glossary of basic terms you should be familiar with before learning the details of neural networks.
