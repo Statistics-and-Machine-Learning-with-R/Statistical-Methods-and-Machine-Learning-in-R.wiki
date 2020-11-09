@@ -19,6 +19,13 @@
    * FAQs are based on possible questions from users and commonly made mistakes.
    * Useful links can provide the user with some other recommendations if they are more interested.
 
+***
+
+# Roadmap
+
+![Overview_V4 (1)](https://user-images.githubusercontent.com/57228346/84870615-d2ab5380-b07f-11ea-8590-e0a901acf583.png)
+
+***
 
 ## About Team:
 &nbsp; &nbsp; &nbsp; ***Syed Abdullah Rizvi***  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***Faizan Ali*** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  ***Rahul Mondal***  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  ***Ammar Ateeq***
@@ -32,8 +39,5 @@
 
 <br>
 
-# Roadmap
-
-![Overview_V4 (1)](https://user-images.githubusercontent.com/57228346/84870615-d2ab5380-b07f-11ea-8590-e0a901acf583.png)
 
  
