@@ -16,3 +16,6 @@ https://www.youtube.com/watch?v=ITf4vHhyGpc&t=1s
 
 **Finding P Value in ANOVA**
 https://www.youtube.com/watch?v=XdZ7BRqznSA&t=2s
+
+## PCA
+https://www.youtube.com/watch?v=FgakZw6K1QQ
