@@ -1,15 +1,23 @@
- **Welcome to the Statistical Methods and Machine Learning in R!**
+ **Statistical Methods and Machine Learning in R!**
 
-## Project Description:
+## WIKI Description:
  
-Comprehensive taxonomic and functional knowledge about microbial communities supports medical and technical application such as fecal diagnostics as well as operation of biogas plants or waste water treatment plants. 
+ This page contains the theoretical concepts and tutorials of the Statistical approach to various research problems, especially for bio-information analysis. 
 
-* [Explanatory Link](https://www.ncbi.nlm.nih.gov/pubmed/28663049).
+* Looking at the right side of this page, there are sections of topics discussing each point technically and descriptively.
+  
+   * Section-1 is about R (install, usage, basic commands).
+   * Section-2 refers to the pre-processing of Data being used for analysis.
+   * Section-3 describes the implementation of Statistical techniques in order to get beneficial information from data.
+   * Section-4 explains the possible use of Machine Learning, its types in R.
+   * Section-5 holds the implementation of these analyses with pictorial description.  
 
 
 
-The aim of this project is to develop an R-based bioinformatic workflow consisting of basic statistics, machine learning and data visualization for biologist to support their data evaluation
+* Pointing at the bottom end, you will find a road-map to perform general statistical analysis and Useful links section.
 
+   * FAQs are based on possible questions from users and commonly made mistakes.
+   * Useful links can provide the user with some other recommendations if they are more interested.
 
 
 ## About Team:
