@@ -1,6 +1,6 @@
 
 
-## WIKI Description:
+## Statistics and Machine learning with R:
  
  This page contains the theoretical concepts and tutorials of the Statistical approach to various research problems, especially for bio-information analysis. 
 
