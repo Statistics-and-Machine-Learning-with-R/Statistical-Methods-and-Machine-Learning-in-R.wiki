@@ -54,7 +54,7 @@ NMDS Maximizes rank-order correlation between distance measures and distance in 
 ![NMDS Shepard Diagram](https://user-images.githubusercontent.com/57228346/98532007-683ebe00-2281-11eb-9fa8-bcbb9b7f346b.png)
 ![NMDS Shepard Diagram 1](https://user-images.githubusercontent.com/57228346/98532017-6b39ae80-2281-11eb-94a6-7d488e50f797.png)
 
-## Scree Plot
+## Scree Plot (For PCA, PCoA or NMDS) 
 ![NMDS Scree Plot](https://user-images.githubusercontent.com/57228346/98532409-f024c800-2281-11eb-808c-bee63bcdb9c6.png)
 
 
