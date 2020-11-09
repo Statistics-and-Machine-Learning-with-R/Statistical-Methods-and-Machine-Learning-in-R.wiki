@@ -47,12 +47,14 @@ Principal Coordinate Analysis, or PCoA, is a method to explore and to visualize 
 ### Stress 
 NMDS Maximizes rank-order correlation between distance measures and distance in ordination space. Points are  iteratively moved to minimize "stress". Stress is a measure of the mismatch between the two kinds of distance.
 
-### Scree Plot
-![NMDS Scree Plot](https://user-images.githubusercontent.com/57228346/98532409-f024c800-2281-11eb-808c-bee63bcdb9c6.png)
+### Interpreting NMDS plots
+![Interpreting NMDS Plot](https://user-images.githubusercontent.com/57228346/98532857-88bb4800-2282-11eb-8e1a-30d582c2f706.png)
 
-### Shepard Diagram
+## Shepard Diagram
 ![NMDS Shepard Diagram](https://user-images.githubusercontent.com/57228346/98532007-683ebe00-2281-11eb-9fa8-bcbb9b7f346b.png)
 ![NMDS Shepard Diagram 1](https://user-images.githubusercontent.com/57228346/98532017-6b39ae80-2281-11eb-94a6-7d488e50f797.png)
 
-### Interpreting NMDS plots
-![Interpreting NMDS Plot](https://user-images.githubusercontent.com/57228346/98532857-88bb4800-2282-11eb-8e1a-30d582c2f706.png)
+## Scree Plot
+![NMDS Scree Plot](https://user-images.githubusercontent.com/57228346/98532409-f024c800-2281-11eb-808c-bee63bcdb9c6.png)
+
+
