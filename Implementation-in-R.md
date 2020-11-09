@@ -1,8 +1,7 @@
 ## Implementation of R Scripts
 
 
-In each folder you will also find a 'read.me' file containing some basic info on the packages used in respected R script file.   
-
+Running R scripts are pretty easy. Kindly follow these steps to download required softwares and then your desired R script file and associated data file to run the scripts.
 
 <br>
 
