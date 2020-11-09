@@ -17,15 +17,15 @@ Copy the contents of the file in a notepad on your PC and save as a .csv file.
 
 ## Steps for Implementation
 
-**1. [Install R and RStudio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio)**
+**1. [Install R and RStudio](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Install-R-and-R-Studio)**
 
 **2. After you have set up your RStudio, you can get our R scripts from the following links** <br/>
-* [T-Test & U-Test]()
-* [ANOVA & Kruskal-Wallis-Test]()
-* [ANOSIM & PERMANOVA]()
-* [Clustering & Ordination]()
-* [Decision Tree]()
-* [Artificial Neural Network]()
+* [T-Test & U-Test](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significance%20Differential%20Tests)
+* [ANOVA & Kruskal-Wallis-Test](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significance%20Differential%20Tests)
+* [ANOSIM & PERMANOVA](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significance%20Differential%20Tests)
+* [Clustering & Ordination](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
+* [Decision Tree](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
+* [Artificial Neural Network](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
 
 **3. Right-click on the file to save the link as a .R file**
 _If there is a failure in Step 3, perform Step 4 & 5, otherwise, proceed to Step 6_
