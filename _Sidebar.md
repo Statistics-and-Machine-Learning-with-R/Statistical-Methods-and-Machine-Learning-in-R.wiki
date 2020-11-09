@@ -29,8 +29,10 @@
 * [Permutational Multivariate  Analysis of Variance (PERMANOVA)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Permutational-Multivariate-Analysis-of-Variance)
 
 ## 4-Multivariate Methods
-**Unsupervised Learning**
 * [Supervised Learning vs Unsupervised Learning](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Unsupervised-Learning)
+
+**Unsupervised Learning**
+
 * [Clustering](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Clustering)
 * [Ordination](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Ordination)
 
