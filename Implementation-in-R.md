@@ -3,13 +3,13 @@
 
 Running R scripts are pretty easy. Kindly follow these steps to download required softwares and then your desired R script file and associated data file to run the scripts.
 
-<br>
+
 
 ## Steps for Implementation
 
 **1**. [Install R and RStudio](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Install-R-and-R-Studio)
 
-**2**.  After you have set up your RStudio, you can get R scripts from the following links. They are arranged in 3 folders in our Github Repo. <br/>
+**2**.  After you have set up your RStudio, you can get R scripts from the following links (shown below the picture). They are arranged in 3 folders in our Github Repo. <br/>
 
 After going into your desired folder, please select the associated data file in 'CSV' format.
 Copy the contents of the file in a notepad on your PC and save as a .csv file.
