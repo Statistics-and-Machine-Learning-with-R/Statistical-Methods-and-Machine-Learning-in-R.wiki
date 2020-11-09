@@ -1,6 +1,6 @@
 # [Home](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki)
 
-## Statistical Tool R
+## 1-Statistical Tool R
 **Programming Language R**
 * [WHAT IS R? <br> WHY R?](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-R-and-Why-R)
 * [Install R & R-Studio](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio)
@@ -12,10 +12,10 @@
 * [What is Shiny](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/What-is-Shiny)
 * [Official Website](https://shiny.rstudio.com/) 
 
-## Data Pre-processing
+## 2-Data Pre-processing
 * [Normalization](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalization)
 
-## Checking for Significant Differences
+## 3-Checking for Significant Differences
 **Group Comparison of Variables within 2 Groups**
 * [Student's T-Test (T-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test)
 * [Mann-Whitney U Test (U-Test)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/U-Test)
@@ -28,7 +28,7 @@
 * [Analysis of Similarities (ANOSIM)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOSIM)
 * [Permutational Multivariate  Analysis of Variance (PERMANOVA)](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Permutational-Multivariate-Analysis-of-Variance)
 
-## Multivariate Methods
+## 4-Multivariate Methods
 **Unsupervised Learning**
 * [Supervised Learning vs Unsupervised Learning](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Unsupervised-Learning)
 * [Clustering](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Clustering)
@@ -39,4 +39,4 @@
 * [Decision Tree](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Decision-Tree/)
 * [Artificial Neural Networks](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Artificial-Neural-Network)
 
-## [Implementation of above algorithms in R](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Implementation-in-R)
+## 5-[Implementation of above algorithms in R](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Implementation-in-R)
