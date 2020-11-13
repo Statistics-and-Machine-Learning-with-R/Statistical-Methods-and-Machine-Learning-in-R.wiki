@@ -56,6 +56,8 @@ Density-Based Spatial Clustering of Applications with Noise (DBSCAN) is a densit
 ![K Means](https://user-images.githubusercontent.com/57228346/99087249-d7424c80-25ca-11eb-9bb2-f665c63de83a.PNG)
 ![DBSCAN 1](https://user-images.githubusercontent.com/57228346/99089612-d3fc9000-25cd-11eb-8ee3-b1e9871356e4.PNG)
 
+We can notice there are 2 noise points & 1 border point
+
 
 ## Hierarchical Clustering
 
@@ -63,8 +65,7 @@ Hierarchical clustering, as the name suggests is an algorithm that builds a hier
 
 The results of hierarchical clustering can be shown using dendrogram. The dendrogram can be interpreted as:
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; ![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/HC_1.webp?raw=true)
-
+![Dendrogram](https://user-images.githubusercontent.com/57228346/99090612-24c0b880-25cf-11eb-875c-c383c7c54869.png)
 
 At the bottom, we start with 25 data points, each assigned to separate clusters. Two closest clusters are then merged till we have just one cluster at the top. The height in the dendrogram at which two clusters are merged represents the distance between two clusters in the data space.
 
