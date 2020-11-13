@@ -83,6 +83,14 @@ Two important things that you should know about hierarchical clustering are:
 * Maximum distance:||a-b||INFINITY = maxi|ai-bi|
 * Mahalanobis distance: √((a-b)T S-1 (-b))   {where, s : covariance matrix}
 
+
+## Example of Hierarchical Clustering
+![K Means](https://user-images.githubusercontent.com/57228346/99087249-d7424c80-25ca-11eb-9bb2-f665c63de83a.PNG)
+![Single Linkage](https://user-images.githubusercontent.com/57228346/99092031-efb56580-25d0-11eb-89f0-21b175bf03b3.PNG)
+![Complete Linkage](https://user-images.githubusercontent.com/57228346/99092112-05c32600-25d1-11eb-94e8-2448a11f5dbf.PNG)
+![Single Linkage Dendrogram](https://user-images.githubusercontent.com/57228346/99092033-f04dfc00-25d0-11eb-9f25-4b6a8bdc797a.PNG)
+![Complete Linkage Dendrogram](https://user-images.githubusercontent.com/57228346/99092111-05c32600-25d1-11eb-908f-3f5d91fe63c9.PNG)
+
 ## Linkage Criteria for Hierarchical Clustering
 ![Linkage Criterion](https://user-images.githubusercontent.com/57228346/98470499-47755a80-21e6-11eb-8383-66ef7e4c6ca8.jpg)
 ****
