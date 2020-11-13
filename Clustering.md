@@ -1,5 +1,7 @@
 ## Clustering
 
+![Clustering](https://user-images.githubusercontent.com/57228346/99085088-10c58880-25c8-11eb-93c5-0889c97dec30.png)
+
 Clustering is the task of dividing the population or data points into a number of groups such that data points in the same groups are more similar to other data points in the same group than those in other groups. In simple words, the aim is to segregate groups with similar traits and assign them into clusters.
 
 ### Types of Clustering
@@ -24,30 +26,35 @@ Now we will be discussing two of the most popular clustering algorithms in detai
 
 ## K Means Clustering
 
-K means is an iterative clustering algorithm that aims to find local maxima in each iteration. This algorithm works in these 5 steps :
+K means is an iterative clustering algorithm that aims to find local maxima in each iteration. This algorithm works in these 6 steps :
 
-1. Specify the desired number of clusters K: Let us choose k=2 for these 5 data points in 2-D space.
+1. Specify the desired number of clusters K
+2. Randomly assign each data point to a cluster
+3. Compute cluster centroids
+4. Re-assign each point to the closest cluster centroid
+5. Re-compute cluster centroids
+6. **Repeat steps 4 and 5 until no improvements are possible: Similarly, we’ll repeat the 4th and 5th steps until we’ll reach global optima. When there will be no further switching of data points between two clusters for two successive repeats. It will mark the termination of the algorithm if not explicitly mentioned.**
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; ![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/KM_1.webp?raw=true)
+## Example of K-Means CLustering with k=2
+![K Means](https://user-images.githubusercontent.com/57228346/99087249-d7424c80-25ca-11eb-9bb2-f665c63de83a.PNG)
+![K Means 1](https://user-images.githubusercontent.com/57228346/99087244-d6a9b600-25ca-11eb-95e4-0f2311bbf5d9.PNG)
 
-2. Randomly assign each data point to a cluster: Let’s assign three points in cluster 1 shown using red color and two points in cluster 2 shown using grey color.
+## DBSCAN Clustering
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/KM_2.webp?raw=true)
+![DBSCAN](https://user-images.githubusercontent.com/57228346/99088371-41a7bc80-25cc-11eb-9f7f-bd7de26e030a.PNG)
+<br />
 
-3. Compute cluster centroids: The centroid of data points in the red cluster is shown using a red cross and those in the grey cluster using a grey cross.
+Density-Based Spatial Clustering of Applications with Noise (DBSCAN) is a density-based clustering algorithm which clusters points based on parameters “eps” & “minPts”
+**eps**: specifies how close points should be to each other to be considered a part of a cluster  
+**minPts**: the minimum number of points to form a dense region
 
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/KM_3.webp?raw=true)
+* A point is a core point if it has more than a specified number of points (minPts) within eps — These are points that are at the interior of a cluster
+* A border point has fewer than minPts within eps but is in the neighbourhood of a core point
+* A noise point is any point that is not a core point nor a border point (outliers).
 
-4. Re-assign each point to the closest cluster centroid: Note that only the data point at the bottom is assigned to the red cluster even though it's closer to the centroid of the grey cluster. Thus, we assign that data point into the grey cluster
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/KM_4.webp?raw=true)
-
-5. Re-compute cluster centroids: Now, re-computing the centroids for both the clusters.
-
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/KM_5.webp?raw=true)
-
-6. Repeat steps 4 and 5 until no improvements are possible: Similarly, we’ll repeat the 4th and 5th steps until we’ll reach global optima. When there will be no further switching of data points between two clusters for two successive repeats. It will mark the termination of the algorithm if not explicitly mentioned.
-
+## Example of DBSCAN Clustering with eps = 0.6 & minPts = 2
+![K Means](https://user-images.githubusercontent.com/57228346/99087249-d7424c80-25ca-11eb-9bb2-f665c63de83a.PNG)
+![DBSCAN 1](https://user-images.githubusercontent.com/57228346/99089612-d3fc9000-25cd-11eb-8ee3-b1e9871356e4.PNG)
 
 
 ## Hierarchical Clustering
@@ -90,13 +97,6 @@ Two important things that you should know about hierarchical clustering are:
 
 * K Means clustering requires prior knowledge of K i.e. no. of clusters you want to divide your data into. But, you can stop at whatever number of clusters you find appropriate in hierarchical clustering by interpreting the dendrogram
 
-## DBSCAN Clustering
-
-![DBSCAN](https://user-images.githubusercontent.com/57228346/98470333-35df8300-21e5-11eb-96c9-658a51f24579.png)
-Density-Based Spatial Clustering of Applications with Noise (DBSCAN) is a density-based clustering algorithm which clusters points based on parameters “eps” & “minPts”
-
-**eps**: specifies how close points should be to each other to be considered a part of a cluster. 
-**minPoints**: the minimum number of points to form a dense region
 
 ## Silhouette Coefficient: Measuring the goodness of Clustering Results
 The silhouette value is a measure of how similar an object is to its own cluster compared to other clusters
