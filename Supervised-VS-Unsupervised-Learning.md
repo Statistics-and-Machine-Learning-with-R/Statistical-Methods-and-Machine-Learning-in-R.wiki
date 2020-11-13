@@ -8,7 +8,6 @@ We will focus on understanding the basic difference between two very common type
 
 ### Supervised Learning:
 
-&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;<img width="602" alt="Screenshot 2020-11-09 at 3 06 38 PM" src="https://user-images.githubusercontent.com/49519053/98551289-6d116b00-229d-11eb-82e9-4b77556fd469.png">
 
 <a href="url"><img src="https://user-images.githubusercontent.com/49519053/98551530-b19d0680-229d-11eb-9909-cd093396e0f9.png" align="right" height="270" width="500" ></a> 
 Before we digging into the technical part, I’ll take a simple example of how <br/> 
