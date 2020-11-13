@@ -104,6 +104,7 @@ Two important things that you should know about hierarchical clustering are:
 ### Different Linkage Criterion handling variously shaped clusters
 
 ![Linkage](https://user-images.githubusercontent.com/57228346/98470537-82778e00-21e6-11eb-8d44-09dae680c9b4.jpg)
+Image Source : https://www.pathtopioneer.com/blog/2020/03/4-1
 ****
 
 ## Difference between K Means and Hierarchical clustering
