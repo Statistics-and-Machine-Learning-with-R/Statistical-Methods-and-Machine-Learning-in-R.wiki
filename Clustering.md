@@ -98,9 +98,11 @@ Two important things that you should know about hierarchical clustering are:
 ![Complete Linkage Dendrogram](https://user-images.githubusercontent.com/57228346/99092111-05c32600-25d1-11eb-908f-3f5d91fe63c9.PNG)
 
 ## Linkage Criteria for Hierarchical Clustering
-![Linkage Criterion](https://user-images.githubusercontent.com/57228346/98470499-47755a80-21e6-11eb-8383-66ef7e4c6ca8.jpg)
+![Linkage Criteria](https://user-images.githubusercontent.com/57228346/99116147-d1ad2c80-25f3-11eb-9b41-dd43ffba75bf.png)
+
 ****
 ![Linkage](https://user-images.githubusercontent.com/57228346/98470537-82778e00-21e6-11eb-8d44-09dae680c9b4.jpg)
+****
 
 ## Difference between K Means and Hierarchical clustering
 
