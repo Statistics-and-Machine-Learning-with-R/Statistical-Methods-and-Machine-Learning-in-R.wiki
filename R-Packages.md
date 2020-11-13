@@ -1,6 +1,6 @@
 # R Packages
 
-![rlibs](https://user-images.githubusercontent.com/57228346/83496819-ef5d5e00-a4b9-11ea-9e53-2f4809217184.jpg)
+
 
 * Many useful R functions come in packages
 * They increase the power of R by improving existing base R functionalities
@@ -35,7 +35,9 @@ A data set is called tidy when:
 
 The opposite of tidy data is messy data, which corresponds to any other arrangement of the data.
 
-![Tidy Data](https://user-images.githubusercontent.com/57228346/83544807-c1e6d380-a4fe-11ea-95be-fc6ff1d88d89.png)
+<img width="350" alt="Screenshot 2020-11-13 at 4 20 56 PM" src="https://user-images.githubusercontent.com/49519053/99089207-491b9580-25cd-11eb-9211-ae7578b6b60f.png">
+<img width="350" alt="Screenshot 2020-11-13 at 4 23 33 PM" src="https://user-images.githubusercontent.com/49519053/99089218-4b7def80-25cd-11eb-916a-86784fb8f93e.png">
+<img width="350" alt="Screenshot 2020-11-13 at 4 28 01 PM" src="https://user-images.githubusercontent.com/49519053/99089221-4caf1c80-25cd-11eb-8b03-ca2052dc0488.png">
 
 <br>
 
