@@ -87,7 +87,13 @@ Two important things that you should know about hierarchical clustering are:
 ## Example of Hierarchical Clustering
 ![K Means](https://user-images.githubusercontent.com/57228346/99087249-d7424c80-25ca-11eb-9bb2-f665c63de83a.PNG)
 ![Single Linkage](https://user-images.githubusercontent.com/57228346/99092031-efb56580-25d0-11eb-89f0-21b175bf03b3.PNG)
+
+<br>
+
 ![Complete Linkage](https://user-images.githubusercontent.com/57228346/99092112-05c32600-25d1-11eb-94e8-2448a11f5dbf.PNG)
+
+<br>
+
 ![Single Linkage Dendrogram](https://user-images.githubusercontent.com/57228346/99092033-f04dfc00-25d0-11eb-9f25-4b6a8bdc797a.PNG)
 ![Complete Linkage Dendrogram](https://user-images.githubusercontent.com/57228346/99092111-05c32600-25d1-11eb-908f-3f5d91fe63c9.PNG)
 
