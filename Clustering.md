@@ -120,8 +120,11 @@ Image Source : https://www.pathtopioneer.com/blog/2020/03/4-1
 
 ## Silhouette Coefficient: Measuring the goodness of Clustering Results
 The silhouette value is a measure of how similar an object is to its own cluster compared to other clusters
-![Silhouette Coefficient](https://user-images.githubusercontent.com/57228346/98470377-7a6b1e80-21e5-11eb-9eda-b832b0677d5a.jpg)
+![Silhouette Coefficient](https://user-images.githubusercontent.com/57228346/99117300-c3f8a680-25f5-11eb-8fbf-f93c751b4514.jpg)
 ![SC](https://user-images.githubusercontent.com/57228346/98470388-8656e080-21e5-11eb-9cdf-8bbd7bc39ef4.png)
+
+This measure has a range of [-1, 1].
+Silhouette coefficients (as these values are referred to as) near +1 indicate that the sample is far away from the neighboring clusters. A value of 0 indicates that the sample is on or very close to the decision boundary between two neighboring clusters and negative values indicate that those samples might have been assigned to the wrong cluster.
 
 ## Applications of Clustering
 
