@@ -9,7 +9,10 @@
 ### In Machine Learning, NORMALIZATION is only required when features have widely varying ranges 
 
 
-![The Datasaurus Dozen](https://user-images.githubusercontent.com/57228346/83620984-62d09f80-a58e-11ea-99a3-e62ef619c4d3.jpg)
+
+<img width="600" alt="Screenshot 2020-11-13 at 4 43 37 PM" src="https://user-images.githubusercontent.com/49519053/99090856-681b2700-25cf-11eb-918a-9363ff5d28bb.png">
+
+
 
 
 
@@ -24,12 +27,21 @@
 
 ## Methods: 
 
-* Standardization: Transforming data into a z-score or t-score i.e. transform data to have a mean of 0 and standard deviation of 1 <br> ![Standardization](https://user-images.githubusercontent.com/57228346/81780632-23ff7a80-94f7-11ea-9912-708f71d17c2a.png)
-
-* Feature Scaling: Rescaling data to have values between 0 & 1 <br> <img width = "360" img height = "150" src = https://user-images.githubusercontent.com/57228346/81780678-3aa5d180-94f7-11ea-83d1-ddba9fd32606.png>
-
-* Normalizing Moments: using the formula μ/σ <br> <img width = "360" img height = "150" src = https://user-images.githubusercontent.com/57228346/81781062-d59eab80-94f7-11ea-9e96-11265f2aefdf.png>
-
+* Standardization: Transforming data into a z-score or t-score i.e. transform data to have a mean of 0 and standard deviation of 1 
+<br/>
+<img width="400" alt="Screenshot 2020-11-13 at 4 49 20 PM" src="https://user-images.githubusercontent.com/49519053/99091940-d3192d80-25d0-11eb-9be8-bf8431a5b97b.png">
+<br/> 
+<br/> 
+* Feature Scaling: Rescaling data to have values between 0 & 1.
+<br/>
+<img width="400" alt="Screenshot 2020-11-13 at 4 50 56 PM" src="https://user-images.githubusercontent.com/49519053/99091950-d6141e00-25d0-11eb-9c91-e77c1b816511.png">
+<br/>
+<br/> 
+* Normalizing Moments: using the formula μ/σ.
+<br/>
+<img width="400" alt="Screenshot 2020-11-13 at 4 53 22 PM" src="https://user-images.githubusercontent.com/49519053/99091954-d7454b00-25d0-11eb-91f4-d415ce50fd53.png">
+<br/>
+<br/>
  
 ## Basic Implementation
 
