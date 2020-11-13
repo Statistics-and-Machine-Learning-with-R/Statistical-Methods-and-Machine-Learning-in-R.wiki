@@ -14,7 +14,7 @@ There are several data types depending upon the nature of work one has to do. Fo
 * A Factor is a Categorical Variable. 
 * A Categorical variable represents types of attributes. e.g. Gender: Male, Female or Flavors of ice cream: Chocolate, Vanilla, Strawberry.
 
-![Factor](https://user-images.githubusercontent.com/57228346/83530532-22204a00-a4ec-11ea-8fc8-01fc9fe8b199.png)
+![Untitled Diagram](https://user-images.githubusercontent.com/41183556/99090986-8da83080-25cf-11eb-9be7-aead4b864c2a.png)
 
 <br>
 
@@ -23,6 +23,7 @@ There are several data types depending upon the nature of work one has to do. Fo
 * An Array is a table with ‘k’ dimensions. Usually used to store data in a table format. If we create an array of dimensions (2,3,4) then 4 rectangular matrices will be created, each with 2 rows and 3 columns.
 
 ![Array](https://user-images.githubusercontent.com/57228346/83530809-87743b00-a4ec-11ea-85fb-24725e097324.png)
+
 
 <br>
 
