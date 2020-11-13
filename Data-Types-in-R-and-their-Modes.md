@@ -56,7 +56,7 @@ There are several data types depending upon the nature of work one has to do. Fo
 
 * A list is the ultimate data type to store every element, including vectors, factors, data frames, and even list itself.
 
-![List](https://user-images.githubusercontent.com/57228346/83534725-7da10680-a4f1-11ea-860a-02e54604a7b8.png)
+![Wiki_Page_DataTypes_11](https://user-images.githubusercontent.com/41183556/99093324-9d754400-25d2-11eb-9b34-ac71c51756d7.png)
 
 <br>
 
