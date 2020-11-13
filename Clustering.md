@@ -76,12 +76,11 @@ Two important things that you should know about hierarchical clustering are:
 * This algorithm has been implemented above using a bottom-up approach. It is also possible to follow a top-down approach starting with all data points assigned in the same cluster and recursively performing splits till each data point is assigned a separate cluster.
 
 * The decision of merging two clusters is taken on the basis of the closeness of these clusters. There are multiple metrics for deciding the closeness of two clusters :
-
-* Euclidean distance: ||a-b||2 = √(Σ(ai-bi))
-* Squared Euclidean distance: ||a-b||22 = Σ((ai-bi)2)
-* Manhattan distance: ||a-b||1 = Σ|ai-bi|
-* Maximum distance:||a-b||INFINITY = maxi|ai-bi|
-* Mahalanobis distance: √((a-b)T S-1 (-b))   {where, s : covariance matrix}
+  * Euclidean distance: ||a-b||2 = √(Σ(ai-bi))
+  * Squared Euclidean distance: ||a-b||22 = Σ((ai-bi)2)
+  * Manhattan distance: ||a-b||1 = Σ|ai-bi|
+  * Maximum distance:||a-b||INFINITY = maxi|ai-bi|
+  * Mahalanobis distance: √((a-b)T S-1 (-b))   {where, s : covariance matrix}
 
 
 ## Example of Hierarchical Clustering
@@ -101,6 +100,9 @@ Two important things that you should know about hierarchical clustering are:
 ![Linkage Criteria](https://user-images.githubusercontent.com/57228346/99116147-d1ad2c80-25f3-11eb-9b41-dd43ffba75bf.png)
 
 ****
+
+### Different Linkage Criterion handling variously shaped clusters
+
 ![Linkage](https://user-images.githubusercontent.com/57228346/98470537-82778e00-21e6-11eb-8d44-09dae680c9b4.jpg)
 ****
 
