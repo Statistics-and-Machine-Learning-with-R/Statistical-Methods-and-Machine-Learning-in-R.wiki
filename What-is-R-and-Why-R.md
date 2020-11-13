@@ -8,7 +8,8 @@
 
 # Why Learn R?
 
-![Why LEarn R](https://user-images.githubusercontent.com/57228346/83494204-38131800-a4b6-11ea-94ed-970a1a024a94.png)
+&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;<img width="534" alt="Screenshot 2020-11-13 at 4 03 48 PM" src="https://user-images.githubusercontent.com/49519053/99086462-dceb6280-25c9-11eb-89b1-824d345256a2.png">
+
 
 
 <br>
