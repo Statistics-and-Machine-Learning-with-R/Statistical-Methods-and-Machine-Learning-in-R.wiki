@@ -22,7 +22,7 @@ There are several data types depending upon the nature of work one has to do. Fo
 
 * An Array is a table with ‘k’ dimensions. Usually used to store data in a table format. If we create an array of dimensions (2,3,4) then 4 rectangular matrices will be created, each with 2 rows and 3 columns.
 
-![Array](https://user-images.githubusercontent.com/57228346/83530809-87743b00-a4ec-11ea-85fb-24725e097324.png)
+![Array (1)](https://user-images.githubusercontent.com/41183556/99092244-30ad7a00-25d1-11eb-8264-ca19de5339f3.png)
 
 
 <br>
@@ -31,7 +31,8 @@ There are several data types depending upon the nature of work one has to do. Fo
 
 * A Matrix is an Array, but having specifically two dimensions, e.g. ‘k=2’.
 
-![Matrix](https://user-images.githubusercontent.com/57228346/83531403-3ca6f300-a4ed-11ea-8e35-b8f0d602f3e0.png)
+![matrix](https://user-images.githubusercontent.com/41183556/99092577-9d287900-25d1-11eb-8e51-4ed9b9814cab.png)
+
 
 <br>
 
