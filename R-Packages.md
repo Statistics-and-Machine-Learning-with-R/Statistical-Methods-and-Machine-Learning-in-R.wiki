@@ -49,7 +49,23 @@ Organize (or reshape) your data in order to make the analysis easier. This proce
 * **separate()**: separate one column into multiple
 * **unite()**: unite multiple columns into one
 
-<img width="450" alt="Screenshot 2020-04-14 at 2 28 22 PM" src="https://user-images.githubusercontent.com/57228346/83545150-19853f00-a4ff-11ea-827b-bc0d491d3911.png">
+## Example of tidyr functions
+
+Let us consider the following dataset
+
+![Dataset](https://user-images.githubusercontent.com/57228346/99119125-0b346680-25f9-11eb-96af-e184aca4b91a.PNG)
+
+### gather()
+![Gather](https://user-images.githubusercontent.com/57228346/99119198-22735400-25f9-11eb-9a82-ccdd5183eb0a.PNG)
+
+### spread() : reversing the gather() function
+![Spread](https://user-images.githubusercontent.com/57228346/99119294-4afb4e00-25f9-11eb-9d36-c843ddefd6d5.PNG)
+
+### unite()
+![Unite](https://user-images.githubusercontent.com/57228346/99119347-5c445a80-25f9-11eb-9095-58af739e91bf.PNG)
+
+### separate() : reversing the unite() function
+![Separate](https://user-images.githubusercontent.com/57228346/99119480-957cca80-25f9-11eb-8106-e60a81e3c631.PNG)
 
 <br>
 
