@@ -42,8 +42,8 @@ Source: https://www.youtube.com/watch?v=HMOI_lkzW08&t=1s&ab_channel=StatQuestwit
 
 * There is a Principal Component/Coordinate for each dimension
 * If we have “n” variables, we would have “n” Principal Components/Coordinates
-    * PC1/PCo1 would span the direction of most variation
-    * PCo2/PCo2 would span in the direction of 2nd most variation
+    * PC1/PCo1/Dim1 would span the direction of most variation
+    * PCo2/PCo2/Dim2 would span in the direction of 2nd most variation
     * .
     * .
     * PC”n”/PCoA”n” would span in the direction of “n”th most variation
