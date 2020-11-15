@@ -49,9 +49,11 @@ A hyperparameter is a setting that affects the structure or operation of the neu
 
 ### What is a Perceptron?
 
-A perceptron is a binary classification algorithm modeled after the functioning of the human brain—it was intended to emulate the neuron. The perceptron, while it has a simple structure, has the ability to learn and solve very complex problems.
+A perceptron is a binary classification algorithm modelled after the functioning of the human brain—it was intended to emulate the neuron. The perceptron, while it has a simple structure, has the ability to learn and solve very complex problems.
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/Perceptron_1.png?raw=true)
+
+Source: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_ 
 
 ### What is Multilayer Perceptron?
 
@@ -59,10 +61,14 @@ A multilayer perceptron (MLP) is a group of perceptrons, organized in multiple l
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/Perceptron_2.png?raw=true)
 
+Source: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_
+
 
 ### The Perceptron Learning Process
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/perceptron-learning-process.png?raw=true)
+
+Source: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_
 
 **The perceptron learns as follows:**
 
@@ -79,12 +85,16 @@ An activation function is a mathematical equation that determines the output of 
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/ACF.png?raw=true)
 
+Source: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_
+
 
 ### Role of the Activation Function
 
 In a neural network, inputs, which are typically real values, are fed into the neurons in the network. Each neuron has a weight, and the inputs are multiplied by the weight and fed into the activation function.
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/ACF_2.png?raw=true)
+
+Source: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_
 
 Each neuron’s output is the input of the neurons in the next layer of the network, and so the inputs cascade through multiple activation functions until eventually, the output layer generates a prediction. Neural networks rely on nonlinear activation functions—the derivative of the activation function helps the network learn through the backpropagation process.
 
@@ -98,6 +108,8 @@ In artificial neural networks, the word bias has two meanings:
 **The bias neuron** In each layer of the neural network, a bias neuron is added, which simply stores a value of 1. The bias neuron makes it possible to move the activation function left, right, up, or down on the number graph. Without a bias neuron, each neuron takes the input and multiplies it by its weight, without adding anything to the activation equation. This means, for example, it is not possible to input a value of zero and generate an output of two. In many cases it’s necessary to move the entire activation function to the left or to the right, upwards or downwards, to generate the required output values; the bias neuron makes this possible.
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/bias.png?raw=true)
+
+Source: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_
 
 ### Overfitting and Underfitting in Neural Networks
 
@@ -117,7 +129,7 @@ Here are a few common methods to avoid overfitting in neural networks:
 
 Here are a few common methods to avoid underfitting in a neural network:
 
-* **Adding neuron layers or inputs**—adding neuron layers, or increasing the number of inputs and neurons in each layer, can generate more complex predictions and improve the fit of the model
+* **Adding neuron layers of inputs**—adding neuron layers, or increasing the number of inputs and neurons in each layer, can generate more complex predictions and improve the fit of the model
 * **Adding more training samples or improving quality**—the more training samples you feed into the network, and the better they represent the variance in the real population, the better the network will perform.
 * **Decreasing regularization parameter**—regularization can be overdone. By using a regularization performance parameter, you can learn the optimal degree of regularization, which can help the model better fit the data.
 
@@ -133,6 +145,8 @@ Here are a few common methods to avoid underfitting in a neural network:
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
 ![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/HPP.png?raw=true)
+
+Source: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_
 
 
 
