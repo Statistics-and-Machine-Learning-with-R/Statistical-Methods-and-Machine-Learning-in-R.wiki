@@ -1,17 +1,19 @@
 ## What is T-Test:  
 
-![independent-samples-t-test_orig](https://user-images.githubusercontent.com/57228346/81626814-0cdc6200-93fd-11ea-9163-e9a379a2dfcd.jpg)
+![t-test](https://user-images.githubusercontent.com/49519053/99195497-6c3d7500-2786-11eb-8058-4a133f796f96.png)
+
 
 <p align="justify">
 A t-test is a statistical hypothesis check which checks if two means/averages (of two groups) are reliably different from each other
 
 ### Why not just MEAN:
-* Looking at mean may show a difference but we cannot be sure if it is reliable difference.
-* For example: If two person(you and me) flip the coin 100 times and you gets more heads,<br/> does that mean in future you will again get more head? NO, because its just a chance
+* Looking at mean may show a difference but we cannot be sure if it is a reliable difference.
+* For example: If two-person(you and me) flip the coin 100 times and you get more heads,<br/> does that mean in the future you will again get more head? NO, because it's just a chance
 
 <br>
-<p align="left"> <img width="600" alt="Screenshot 2020-04-14 at 6 17 51 PM" src="https://user-images.githubusercontent.com/49519053/79248743-86c01080-7e7c-11ea-827d-07460c07bb48.png"> </p>
 
+
+![t-test2](https://user-images.githubusercontent.com/49519053/99196010-d6a3e480-2789-11eb-9d30-bd6d03263784.png)
 
 <br>
 
@@ -20,20 +22,23 @@ A t-test is a statistical hypothesis check which checks if two means/averages (o
 
 | Descriptive Statistics | Inferential Statistics |
 | :-------: | :-------: |
-| It is stat, such as mean, it describes data but does not goes beyond that. | It is stat, such as **t-test**, that allow us to make inferences beyond our data.  |
+| It is a stat, such as mean, it describes data but does not goes beyond that. | It is a stat, such as **t-test**, that allows us to make inferences beyond our data.  |
 
 <br>
 
 ## Example for T-test:
-* The working of t-test can be understand by a test.
+* The working of t-test can be understood by a test.
 * Let's test a cholesterol control pill on two groups <br/> but in a way that half of them get the drug and rest half get the inactive drug.
 
 <br>
  
 <p align="left"> 
-<img width="500" alt="Screenshot 2020-04-14 at 6 36 19 PM" src="https://user-images.githubusercontent.com/49519053/79250629-3e562200-7e7f-11ea-990e-31c69e55da2c.png">. 
 
-* So, the mean cholesterol of both group is different. But Is the <br/> difference reliable? Is the drug working or not? There we can check by **T-test** analysis.
+![t-test3](https://user-images.githubusercontent.com/49519053/99196228-626a4080-278b-11eb-9b0a-f7b7cc16cf70.png)
+
+
+
+* So, the mean cholesterol of both groups is different. But Is the <br/> difference reliable? Is the drug working or not? There we can check by **T-test** analysis.
 
 <br>
 
@@ -63,11 +68,11 @@ A t-test is a statistical hypothesis check which checks if two means/averages (o
 <br>
 
 ## Limitations in T-test:
-1. Results can only be applied to population that resembles the sample.<br/> e.g. Cholesterol drug test was conducted for adults, So i can not be true for children. 
+1. Results can only be applied to a population that resembles the sample.<br/> e.g. Cholesterol drug test was conducted for adults, So i can not be true for children. 
 
 2. Sample and Population should be roughly normal in distribution.
 
-3. Each group should have same number of data points. Otherwise there will be inaccurate results.
+3. Each group should have the same numbers of data points. Otherwise, there will be inaccurate results.
 
 4. All data should be independent.
 
