@@ -77,10 +77,10 @@ Two important things that you should know about hierarchical clustering are:
 * This algorithm has been implemented above using a bottom-up approach. It is also possible to follow a top-down approach starting with all data points assigned in the same cluster and recursively performing splits till each data point is assigned a separate cluster.
 
 * The decision of merging two clusters is taken on the basis of the closeness of these clusters. There are multiple metrics for deciding the closeness of two clusters :
-* Euclidean Distance
-* Manhattan Distance
-* Minkowski Distance
-* Hamming Distance
+1. Euclidean Distance
+2. Manhattan Distance
+3. Minkowski Distance
+4. Hamming Distance
 
 _For details regarding these, kindly visit: https://www.analyticsvidhya.com/blog/2020/02/4-types-of-distance-metrics-in-machine-learning/_
 
