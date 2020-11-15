@@ -1,6 +1,7 @@
 ## Analysis of Variance
 
 ![anova 1](https://user-images.githubusercontent.com/49519053/99197071-5df45680-2790-11eb-8b6e-16b46706985f.png)
+<p align="justify">
 
 Analysis of Variance (ANOVA) is a parametric statistical technique used to compare datasets. It is similar in application to techniques such as t-test and z-test, in that it is used to compare means and the relative variance between them. However, analysis of variance (ANOVA) is best applied where more than 2 populations or samples are meant to be compared.
 
@@ -46,3 +47,5 @@ ANOVA is (in part) a test of statistical significance. The American Psychologica
 While ANOVA is conservative (in maintaining a significance level) against multiple comparisons in one dimension, it is not conservative against comparisons in multiple dimensions.
 
 A common mistake is to use an ANOVA (or Kruskal–Wallis) for analysis of ordered groups, e.g. in time sequence (changes over months), in disease severity (mild, moderate, severe), or in distance from a set point (10 km, 25 km, 50 km). Data in three or more ordered groups that are defined by the researcher should be analyzed by Linear Trend Estimation.
+
+<p/>
