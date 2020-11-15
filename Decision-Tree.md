@@ -5,7 +5,7 @@
 A decision tree can be used to visually and explicitly represent decisions and decision making. As the name goes, it uses a tree-like model of decisions that have influenced a wide area of machine learning, covering both classification and regression.
 
 ## Hunt's Algorithm for Decision Tree Induction
-![Picture2](https://user-images.githubusercontent.com/41183556/98440815-3bf93500-20fb-11eb-8979-2a29d968b894.png)
+![Hunt](https://user-images.githubusercontent.com/57228346/99194138-e3224000-277d-11eb-9481-b0e9acf0fb27.png)
 
 * If Dt contains records that belong the same class yt, then t is a leaf node labeled as yt. <Br/>
 * If Dt is an empty set, then t is a leaf node labeled by the default class, yd. <Br/>
