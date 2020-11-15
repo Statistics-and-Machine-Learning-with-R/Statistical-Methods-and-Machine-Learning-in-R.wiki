@@ -2,7 +2,7 @@
 
 <p align= "justify">
 
-**Elimination of Units of Measurement for Easier Comparison of Data from Different Places**
+### Elimination of Units of Measurement for Easier Comparison of Data from Different Places
 
 ## Why do we do it?
 
