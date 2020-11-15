@@ -65,5 +65,5 @@ There are several data types depending upon the nature of work one has to do. Fo
 ![Data types and their modes](https://user-images.githubusercontent.com/57228346/83535789-b1306080-a4f2-11ea-9d52-8202461ad12b.jpg)
 
 ## REFERENCES
-* https://www.tutorialspoint.com/r/r_arrays.htm
-<br>
+* https://www.tutorialspoint.com/r/r_arrays.htm <br>
+* https://static-bcrf.biochem.wisc.edu/tutorials/r/r_intro/r_i_intro.html
