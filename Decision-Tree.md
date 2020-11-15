@@ -18,6 +18,8 @@ Gini impurity is a measure of how often a randomly chosen element from the set w
 * **ENTROPY** <Br/>
 Entropy is the measure of randomness in the universe of discourse.
 
+Source: https://en.wikipedia.org/wiki/Decision_tree_learning
+
 ## OVERFITTING IN DECISION TREES
 ![Picture3](https://user-images.githubusercontent.com/41183556/98466486-1be77580-21d0-11eb-87d6-879b0d1e66c4.png)
 
@@ -31,6 +33,3 @@ Entropy is the measure of randomness in the universe of discourse.
 * A Decision Tree is Pruned to reduce overfitting and attain better results. <Br/>
 * Pruning reduces the size of decision trees by removing parts of the tree that do not provide power to classify instances.<Br/>
 * At each stage of splitting the tree, we check the cross-validation error. If the error does not decrease significantly enough then we stop.
-
-## REFERENCES
-* https://en.wikipedia.org/wiki/Decision_tree_learning
