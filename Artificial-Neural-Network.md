@@ -150,5 +150,5 @@ Source: https://missinglink.ai/guides/neural-network-concepts/complete-guide-art
 
 
 
-_Source (inc. images): https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_ 
+_Source (Content & Images): https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_ 
 
