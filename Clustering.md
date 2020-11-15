@@ -139,4 +139,4 @@ Clustering has a large no. of applications spread across various domains. Some o
 * Image segmentation
 * Anomaly detection
 
-_For more details visit https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-clustering-and-different-methods-of-clustering/#:~:text=Clustering%20is%20the%20task%20of,and%20assign%20them%20into%20clusters. from where the above information is taken._
+_For more details visit: https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-clustering-and-different-methods-of-clustering/#:~:text=Clustering%20is%20the%20task%20of,and%20assign%20them%20into%20clusters. which is also the source._
