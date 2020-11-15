@@ -67,3 +67,5 @@ ecologically unlikely
 * Do not assign group membership based on the results of clustering (or a similar exploratory method) applied to the same data set and then treat a significant ANOSIM result as meaningful. This is an example of data dredging.
 * Running ANOSIM on groups with very different dispersions can lead to unreliable results. Groups with very different dispersions may produce high R values, even if there's no real difference in their centroids. If differences in group dispersion are as meaningful to your analysis as differences in group centre, this may not be an issue
 * Criticism of this and other (dis)similarity-based methods should be considered (e.g. Warton et al., 2012).
+
+_Source: https://mb3is.megx.net/gustame/hypothesis-tests/anosim_
