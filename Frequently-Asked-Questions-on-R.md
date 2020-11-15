@@ -44,6 +44,11 @@ Despite these possible reasons for having an incorrect result, K-Means clusterin
 * K Means is found to work well when the shape of the clusters is hyper spherical (like circle in 2D, sphere in 3D).
 * K Means clustering requires prior knowledge of K i.e. no. of clusters you want to divide your data into. But, you can stop at whatever number of clusters you find appropriate in hierarchical clustering by interpreting the dendrogram.
 
+
+_Source for DT questions: https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-clustering-and-different-methods-of-clustering/_
+
+
+
 ### What Is the Role of Activation Functions in a Neural Network?
 
 At the most basic level, an activation function decides whether a neuron should be fired or not. It accepts the weighted sum of the inputs and bias as input to any activation function. Step function, Sigmoid, ReLU, Tanh, and Softmax are examples of activation functions.
@@ -84,6 +89,8 @@ There are two methods here: we can either initialize the weights to zero or assi
 Initializing all weights to 0: This makes your model similar to a linear model. All the neurons and every layer perform the same operation, giving the same output and making the deep net useless.
 
 Initializing all weights randomly: Here, the weights are assigned randomly by initializing them very close to 0. It gives better accuracy to the model since every neuron performs different computations. This is the most commonly used method.
+
+_Source for ANN questions: https://www.simplilearn.com/tutorials/deep-learning-tutorial/deep-learning-interview-questions_
 
 
 
