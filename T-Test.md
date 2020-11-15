@@ -42,7 +42,6 @@ A t-test is a statistical hypothesis check which checks if two means/averages (o
 
 <br>
 
-<p align="left"> <img width="400" alt="Screenshot 2020-04-14 at 6 54 21 PM" src="https://user-images.githubusercontent.com/49519053/79252171-7cecdc00-7e81-11ea-8dae-25492136f0de.png">. 
 
 * Where difference between groups is 2 and difference with-in groups is 6 <br/> So, t=> 2/6 = 0.3 
 * To, check the reliability of test *p-value* is used. Whereas, p-value tells <br/>that there is a real difference between two groups or its just a fluke.
