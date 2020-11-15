@@ -1,6 +1,5 @@
 ## Kruskal-Wallis-Test (H-Test)
-
-![kruskal-wallis_orig](https://user-images.githubusercontent.com/57228346/81626754-e74f5880-93fc-11ea-98a3-2a2da756061e.jpg)
+![kw](https://user-images.githubusercontent.com/49519053/99197845-2c31be80-2795-11eb-97b7-5779a1b705b8.png)
 
 The Kruskal-Wallis H test (sometimes also called the "one-way ANOVA on ranks") is a rank-based nonparametric test that can be used to determine if there are statistically significant differences between two or more groups of an independent variable on a continuous or ordinal dependent variable. It is considered the nonparametric alternative to the one-way ANOVA, and an extension of the Mann-Whitney U test to allow the comparison of more than two independent groups.
 
