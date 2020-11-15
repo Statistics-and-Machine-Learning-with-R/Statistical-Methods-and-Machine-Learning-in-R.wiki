@@ -1,7 +1,6 @@
 ## PERMANOVA over [ANOSIM](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOSIM)?
 
-![manova_orig](https://user-images.githubusercontent.com/57228346/81627210-f551a900-93fd-11ea-81d5-48ed26fc92ef.jpg)
-
+![Permanova](https://user-images.githubusercontent.com/49519053/99197904-a3ffe900-2795-11eb-864b-5ce356d1da29.png)
 
 ANOSIM tests whether distances between groups are greater than within groups. PERMANOVA tests whether distances differ between groups.
 Both tests are sensitive to unbalanced designs and differences in dispersion (variance) within groups (e.g. not good when your groups have different variability). Anderson and Walsh (2013) conducted a simulation-based comparison of PERMANOVA and ANOSIM and found that PERMANOVA is more robust in general for ecological data, but still sensitive to heterogeneity of variance among groups. You should evaluate this assumption before using either test.
