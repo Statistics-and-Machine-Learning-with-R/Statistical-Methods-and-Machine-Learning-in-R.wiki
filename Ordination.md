@@ -35,14 +35,24 @@ Principal Coordinate Analysis, or PCoA, is a method to explore and to visualize 
 ## PCA vs PCoA
 ![PCA vs PCoA](https://user-images.githubusercontent.com/57228346/98530968-ef8b3200-227f-11eb-80c5-6004a89ca48c.png)
 
-Source : https://www.youtube.com/watch?v=HMOI_lkzW08&t=1s&ab_channel=StatQuestwithJoshStarmer
+Source: https://www.youtube.com/watch?v=HMOI_lkzW08&t=1s&ab_channel=StatQuestwithJoshStarmer
 
-### Interpreting Principal Components
-![Interpreting Principal Components](https://user-images.githubusercontent.com/57228346/98532883-9244b000-2282-11eb-8ea9-b180862998ce.PNG)
+## Interpreting Principal Components
+![PCA](https://user-images.githubusercontent.com/57228346/99188771-fcb38f80-275d-11eb-9507-c2eab487dc89.png)
+
+* There is a Principal Component/Coordinate for each dimension
+* If we have “n” variables, we would have “n” Principal Components/Coordinates
+    * PC1/PCo1 would span the direction of most variation
+    * PCo2/PCo2 would span in the direction of 2nd most variation
+    * .
+    * .
+    * PC”n”/PCoA”n” would span in the direction of “n”th most variation
+* Each axis has an eigenvalue whose magnitude indicates the amount of variation captured in that axis
+
 
 ## Non-metric MultiDimensional Scaling (NMDS)
 
-* Non-Metric Multidimensional Scaling is fundamentally different than PCA, CA; more robust :  produces an ordination based on a distance or dissimilarity matrix.
+* Non-Metric Multidimensional Scaling is fundamentally different than PCA, CA; more robust:  produces an ordination based on a distance or dissimilarity matrix.
 * Ordination based on ranks rather than distance rather than object A being 2.1 units distant from object B and 4.4 units distant from object C, object C is the "first" most distant from object A while object C is the "second" most distant.
 * Avoids assumption of linear relationships among variables
 
