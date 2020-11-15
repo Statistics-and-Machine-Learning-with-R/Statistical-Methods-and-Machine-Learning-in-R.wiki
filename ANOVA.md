@@ -1,9 +1,6 @@
 ## Analysis of Variance
 
-![random-effects-anova_orig](https://user-images.githubusercontent.com/57228346/81627033-8aa06d80-93fd-11ea-8152-835ee99561cb.jpg)
-
-![ANOVA](https://user-images.githubusercontent.com/57228346/81624436-7016c600-93f6-11ea-923f-5096a14a77d0.png)
-
+![anova 1](https://user-images.githubusercontent.com/49519053/99197071-5df45680-2790-11eb-8b6e-16b46706985f.png)
 
 Analysis of Variance (ANOVA) is a parametric statistical technique used to compare datasets. It is similar in application to techniques such as t-test and z-test, in that it is used to compare means and the relative variance between them. However, analysis of variance (ANOVA) is best applied where more than 2 populations or samples are meant to be compared.
 
