@@ -136,5 +136,5 @@ Here are a few common methods to avoid underfitting in a neural network:
 
 
 
-_For more details visit: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/ from where the above information is taken._ 
+_Source of all the above info: https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/ _ 
 
