@@ -50,3 +50,6 @@ According to Anderson (2001), the only assumption of PERMANOVA is that the objec
 * This method generally assumes balanced designs, however, unbalanced designs can be handled (see McArdle and Anderson, 2001).
 * Anderson (2001) warns that groups of objects with different dispersions, yet no significant differences in centres (centres are similar to means, but may be non-Euclidean), may result in misleadingly low P-values. It is thus recommended that the dispersion be evaluated and considered when interpreting the results of PERMANOVA. See Anderson (2006) for a discussion on tests of multivariate dispersion.
 * Criticisms of this and other (dis)similarity-based methods should be taken into account (e.g. Warton et al. 2012).
+
+
+Source: https://mb3is.megx.net/gustame/hypothesis-tests/manova/npmanova
