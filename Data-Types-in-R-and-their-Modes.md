@@ -14,7 +14,8 @@ There are several data types depending upon the nature of work one has to do. Fo
 * A Factor is a Categorical Variable. 
 * A Categorical variable represents types of attributes. e.g. Gender: Male, Female or Flavors of ice cream: Chocolate, Vanilla, Strawberry.
 
-![Untitled Diagram](https://user-images.githubusercontent.com/41183556/99090986-8da83080-25cf-11eb-9be7-aead4b864c2a.png)
+![D1_new](https://user-images.githubusercontent.com/41183556/99193700-f089fb00-277a-11eb-8d04-746fff639526.png)
+
 
 
 
