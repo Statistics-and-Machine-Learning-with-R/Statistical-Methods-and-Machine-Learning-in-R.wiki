@@ -78,7 +78,7 @@ What we need to do now is to create a function in R that will normalize the data
 
 * Now, let's code this process out!
 
-* I believe there are packages that have this command built in by now, but when I was working on my first algorithm, I made my own function for it due to time constraints.
+* I believe there are packages that have this command built-in by now, but when I was working on my first algorithm, I made my own function for it due to time constraints.
 
 * Let's call our function `normalize()`.
 
@@ -107,7 +107,7 @@ mydata$dist_norm<-normalize(mydata$dist)`
 
 ### Part 4. Visualization of normalized data in R:
 
-* The difference can be found between normalized and un normalized data by ploting them.
+* The difference can be found between normalized and un-normalized data by plotting them.
 * Plot a Scatter graph between "speed and dist" & "speed_norm and dist_norm"
 * The output result would be something like this: 
 
@@ -117,10 +117,7 @@ mydata$dist_norm<-normalize(mydata$dist)`
 
 
 
-
-
-
-
+### The process of Normalization does not change the distribution of a variable as we can see above. It just scales the dataset and shifts the position on the coordinate axes
 
 
 </p>
