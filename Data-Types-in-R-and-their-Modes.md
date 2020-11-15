@@ -16,9 +16,7 @@ There are several data types depending upon the nature of work one has to do. Fo
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/41183556/99090986-8da83080-25cf-11eb-9be7-aead4b864c2a.png)
 
-## REFERENCES
-* https://www.tutorialspoint.com/r/r_arrays.htm
-<br>
+
 
 ## Array
 
@@ -65,3 +63,7 @@ There are several data types depending upon the nature of work one has to do. Fo
 # Data Types & Their Modes
 
 ![Data types and their modes](https://user-images.githubusercontent.com/57228346/83535789-b1306080-a4f2-11ea-9d52-8202461ad12b.jpg)
+
+## REFERENCES
+* https://www.tutorialspoint.com/r/r_arrays.htm
+<br>
