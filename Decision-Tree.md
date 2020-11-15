@@ -32,4 +32,5 @@ Entropy is the measure of randomness in the system.
 * Pruning reduces the size of decision trees by removing parts of the tree that do not provide power to classify instances.<Br/>
 * At each stage of splitting the tree, we check the cross-validation error. If the error does not decrease significantly enough then we stop.
 
-
+## REFERENCES
+* https://en.wikipedia.org/wiki/Decision_tree_learning
