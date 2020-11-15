@@ -56,15 +56,27 @@ Source: https://www.youtube.com/watch?v=HMOI_lkzW08&t=1s&ab_channel=StatQuestwit
 * Ordination based on ranks rather than distance rather than object A being 2.1 units distant from object B and 4.4 units distant from object C, object C is the "first" most distant from object A while object C is the "second" most distant.
 * Avoids assumption of linear relationships among variables
 
-### Stress 
-NMDS Maximizes rank-order correlation between distance measures and distance in ordination space. Points are  iteratively moved to minimize "stress". Stress is a measure of the mismatch between the two kinds of distance.
-
-### Interpreting NMDS plots
-![Interpreting NMDS Plot](https://user-images.githubusercontent.com/57228346/98532857-88bb4800-2282-11eb-8e1a-30d582c2f706.png)
+## Stress 
+NMDS Maximizes rank-order correlation between distance measures and distance in ordination space. Points are iteratively moved to minimize "stress". Stress is a measure of the mismatch between the two kinds of distance.
 
 ## Shepard Diagram
-![NMDS Shepard Diagram](https://user-images.githubusercontent.com/57228346/98532007-683ebe00-2281-11eb-9fa8-bcbb9b7f346b.png)
-![NMDS Shepard Diagram 1](https://user-images.githubusercontent.com/57228346/98532017-6b39ae80-2281-11eb-94a6-7d488e50f797.png)
+![Shepard Diagram](https://user-images.githubusercontent.com/57228346/99193155-6f7d3480-2777-11eb-88db-1db4342d7615.png)
+
+"Goodness-of-fit" is measured by stress, a measure of rank order disagreement between observed & fitted(in the reduced dimension) distance. Ideally all points should fall on the monotonic "red" line.
+Shepard Diagram helps us decide the number of dimensions we should use to plot our ordination results
+
+![NMDS Shepard Diagram 1](https://user-images.githubusercontent.com/57228346/99193281-4ad58c80-2778-11eb-9560-8b4e089c5dd1.png)
+
+### Interpreting NMDS plots
+![NMDS](https://user-images.githubusercontent.com/57228346/99193346-af90e700-2778-11eb-931c-a34291745bb4.png)
+
+Like other ordination plots, you should qualitatively identify gradients corresponding to the underlying process 
+
+**Differences from eigenanalysis** :
+
+* Does not extract components(based on distances) so axes are meaningless
+* The plot can be rotated, translated or scaled as long as relative distances are maintained
+
 
 ## Scree Plot (For PCA, PCoA or NMDS) 
 ![NMDS Scree Plot](https://user-images.githubusercontent.com/57228346/98532409-f024c800-2281-11eb-808c-bee63bcdb9c6.png)
