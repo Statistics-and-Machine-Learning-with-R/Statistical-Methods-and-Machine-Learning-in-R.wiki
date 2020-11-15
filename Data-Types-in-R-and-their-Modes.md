@@ -22,8 +22,10 @@ There are several data types depending upon the nature of work one has to do. Fo
 
 * An Array is a table with ‘k’ dimensions. Usually used to store data in a table format. If we create an array of dimensions (2,3,4) then 4 rectangular matrices will be created, each with 2 rows and 3 columns.
 
-![Array (1)](https://user-images.githubusercontent.com/41183556/99092244-30ad7a00-25d1-11eb-8264-ca19de5339f3.png)
+![Array (1)](https://user-images.githubusercontent.com/41183556/99092244-30ad7a00-25d1-11eb-8264-ca19de5339f3.png) 
+<br>
 
+Source: https://www.tutorialspoint.com/r/r_arrays.htm 
 
 <br>
 
@@ -61,9 +63,5 @@ There are several data types depending upon the nature of work one has to do. Fo
 <br>
 
 # Data Types & Their Modes
-
-![Data types and their modes](https://user-images.githubusercontent.com/57228346/83535789-b1306080-a4f2-11ea-9d52-8202461ad12b.jpg)
-
-## REFERENCES
-* https://www.tutorialspoint.com/r/r_arrays.htm <br>
-* https://static-bcrf.biochem.wisc.edu/tutorials/r/r_intro/r_i_intro.html
+![Data types and their modes](https://user-images.githubusercontent.com/57228346/83535789-b1306080-a4f2-11ea-9d52-8202461ad12b.jpg) <br>
+Source: https://slideplayer.com/slide/5158709/
