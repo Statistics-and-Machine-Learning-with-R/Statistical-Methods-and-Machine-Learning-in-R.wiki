@@ -16,7 +16,7 @@ A decision tree can be used to visually and explicitly represent decisions and d
 Gini impurity is a measure of how often a randomly chosen element from the set would be incorrectly labeled if it was randomly labeled according to the distribution of labels in the subset.
 
 * **ENTROPY** <Br/>
-Entropy is the measure of randomness in the system.
+Entropy is the measure of randomness in the universe of discourse.
 
 ## OVERFITTING IN DECISION TREES
 ![Picture3](https://user-images.githubusercontent.com/41183556/98466486-1be77580-21d0-11eb-87d6-879b0d1e66c4.png)
