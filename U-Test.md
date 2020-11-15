@@ -1,7 +1,5 @@
 ## Why U-Test over [T-Test](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/T-Test) : 
-
-![mann-whitney-u-and-homogeneity-of-variance_orig](https://user-images.githubusercontent.com/57228346/81626877-2c738a80-93fd-11ea-9bd7-0644536cf130.jpg)
-<br>
+![u-test 1](https://user-images.githubusercontent.com/49519053/99196766-bde9fd80-278e-11eb-8c93-2a829a665271.png)
 <p align="justify"> The two-sample t-test is one of the most used statistical procedures. Its purpose is to test the hypothesis that the means of two groups are the same. The test assumes that the variable in question is normally distributed in two groups. When this assumption is in doubt, the non-parametric Wilcoxon-Mann-Whitney (or rank-sum ) test is sometimes suggested as an alternative to the t-test (e.g. the Wikipedia page on the t-test), which doesn't rely on distributional assumptions. 
 
 <br>
@@ -16,7 +14,7 @@ U-Test is to be used as an alternative to the two-sample t-test (for example bec
 * And order them with respect to their ranks (Figure-2).
 
 <br>
-
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 'Figure-1' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  'Figure-2'
 
 <p align="center">
