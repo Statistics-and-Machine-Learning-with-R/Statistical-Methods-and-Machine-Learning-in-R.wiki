@@ -45,6 +45,7 @@ K means is an iterative clustering algorithm that aims to find local maxima in e
 <br />
 
 Density-Based Spatial Clustering of Applications with Noise (DBSCAN) is a density-based clustering algorithm which clusters points based on parameters “eps” & “minPts”
+
 **eps**: specifies how close points should be to each other to be considered a part of a cluster  
 **minPts**: the minimum number of points to form a dense region
 
