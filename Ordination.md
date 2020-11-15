@@ -79,6 +79,9 @@ Like other ordination plots, you should qualitatively identify gradients corresp
 
 
 ## Scree Plot (For PCA, PCoA or NMDS) 
-![NMDS Scree Plot](https://user-images.githubusercontent.com/57228346/98532409-f024c800-2281-11eb-808c-bee63bcdb9c6.png)
+![Scree Plot](https://user-images.githubusercontent.com/57228346/99193400-f41c8280-2778-11eb-907d-254310c14ad6.png)
 
+In multivariate statistics, a scree plot is a line plot of the eigenvalues of factors or principal components in an analysis. The scree plot is used to determine the number of principal components to keep in a principal component analysis (PCA)
+
+In this case, we can see 2 Principal Components are enough to capture approximately 90% variance of data with respect to all the dimensions
 
