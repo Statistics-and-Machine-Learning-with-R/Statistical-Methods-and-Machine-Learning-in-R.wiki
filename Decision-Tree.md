@@ -1,5 +1,5 @@
 # DECISION TREE 
-![Picture1](https://user-images.githubusercontent.com/41183556/98440730-b6758500-20fa-11eb-80c5-19d70d818528.png)
+![hunts (1)](https://user-images.githubusercontent.com/57228346/99192673-5de65d80-2774-11eb-949c-57e8d3db31dc.png)
 
 ## WHAT IS A DECISION TREE
 A decision tree can be used to visually and explicitly represent decisions and decision making. As the name goes, it uses a tree-like model of decisions that have influenced a wide area of machine learning, covering both classification and regression.
