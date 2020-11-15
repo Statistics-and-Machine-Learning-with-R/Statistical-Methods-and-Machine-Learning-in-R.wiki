@@ -16,6 +16,8 @@ There are several data types depending upon the nature of work one has to do. Fo
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/41183556/99090986-8da83080-25cf-11eb-9be7-aead4b864c2a.png)
 
+## REFERENCES
+* https://www.tutorialspoint.com/r/r_arrays.htm
 <br>
 
 ## Array
