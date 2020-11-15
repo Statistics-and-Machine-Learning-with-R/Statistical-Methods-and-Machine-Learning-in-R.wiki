@@ -23,6 +23,8 @@ Source: https://en.wikipedia.org/wiki/Decision_tree_learning
 ## OVERFITTING IN DECISION TREES
 ![Picture3](https://user-images.githubusercontent.com/41183556/98466486-1be77580-21d0-11eb-87d6-879b0d1e66c4.png)
 
+Source: ![Hunt](https://user-images.githubusercontent.com/57228346/99194138-e3224000-277d-11eb-9481-b0e9acf0fb27.png)
+
 * Generally Data is split into Training data and Testing data for model training. <Br/>
 * Model is trained on Training Data and later on, its accuracy is calculated on the basis of Results taken using Testing Dataset. <Br/>
 * While training the model a very common complication occurs that is called OVER-fitting. <Br/>
