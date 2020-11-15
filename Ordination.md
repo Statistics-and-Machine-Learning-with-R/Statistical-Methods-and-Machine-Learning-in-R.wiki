@@ -35,6 +35,8 @@ Principal Coordinate Analysis, or PCoA, is a method to explore and to visualize 
 ## PCA vs PCoA
 ![PCA vs PCoA](https://user-images.githubusercontent.com/57228346/98530968-ef8b3200-227f-11eb-80c5-6004a89ca48c.png)
 
+Source : https://www.youtube.com/watch?v=HMOI_lkzW08&t=1s&ab_channel=StatQuestwithJoshStarmer
+
 ### Interpreting Principal Components
 ![Interpreting Principal Components](https://user-images.githubusercontent.com/57228346/98532883-9244b000-2282-11eb-8ea9-b180862998ce.PNG)
 
