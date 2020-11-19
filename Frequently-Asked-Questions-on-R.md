@@ -1,3 +1,5 @@
+# Installation Questions:
+
 ### What is the difference between R & RStudio?
 
 R is an environment whereas RStudio is the application to write and run codes in an R environment
@@ -6,9 +8,15 @@ R is an environment whereas RStudio is the application to write and run codes in
 
 Yes. WIthout R, RStudio would not work. And RStudio is the application to create projects in R. [Here](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Install-R-and-R-Studio) you can find details on how to download R & RStudio
 
+
+# Normalization Questions:
+
 ### What Is Data Normalization, and Why Do We Need It?
 
 The process of standardizing and reforming data is called “Data Normalization.” It’s a pre-processing step to eliminate data redundancy. Often, data comes in, and you get the same information in different formats. In these cases, you should rescale values to fit into a particular range, achieving better convergence.
+
+
+# Clustering Questions:
 
 
 ### What are advantages and disadvantages of using K-means: 
@@ -47,6 +55,8 @@ Despite these possible reasons for having an incorrect result, K-Means clusterin
 
 _Source for DT questions: https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-clustering-and-different-methods-of-clustering/_
 
+
+# Artificial Neural Networks Questions
 
 
 ### What Is the Role of Activation Functions in a Neural Network?
