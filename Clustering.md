@@ -4,13 +4,13 @@
 
 Clustering is the task of dividing the population or data points into a number of groups such that data points in the same groups are more similar to other data points in the same group than those in other groups. In simple words, the aim is to segregate groups with similar traits and assign them into clusters.
 
-### Types of Clustering
+## Types of Clustering
 
 * **Hard Clustering**: In hard clustering, each data point either belongs to a cluster completely or not. For example, in the above example, each customer is put into one group out of the 10 groups.
 
 * **Soft Clustering:** In soft clustering, instead of putting each data point into a separate cluster, a probability or likelihood of that data point to be in those clusters is assigned. For example, from the above scenario, each customer is assigned a probability to be in either of 10 clusters of the retail store.
 
-### Types of clustering algorithms
+## Types of clustering algorithms
 
 Since the task of clustering is subjective, the means that can be used for achieving this goal are plenty. Every methodology follows a different set of rules for defining the ‘similarity’ among data points. In fact, there are more than 100 clustering algorithms known. But few of the algorithms are used popularly, let’s look at them in detail:
 
@@ -39,18 +39,20 @@ K means is an iterative clustering algorithm that aims to find local maxima in e
 ![K Means](https://user-images.githubusercontent.com/57228346/99087249-d7424c80-25ca-11eb-9bb2-f665c63de83a.PNG)
 ![K Means 1](https://user-images.githubusercontent.com/57228346/99087244-d6a9b600-25ca-11eb-95e4-0f2311bbf5d9.PNG)
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
+
 ## DBSCAN Clustering
 
 ![DBSCAN](https://user-images.githubusercontent.com/57228346/99088371-41a7bc80-25cc-11eb-9f7f-bd7de26e030a.PNG)
 <br />
 
-Density-Based Spatial Clustering of Applications with Noise (DBSCAN) is a density-based clustering algorithm which clusters points based on parameters “eps” & “minPts”
+Density-Based Spatial Clustering of Applications with Noise (DBSCAN) is a density-based clustering algorithm that clusters points based on parameters “eps” & “min.Pts”
 
 **eps**: specifies how close points should be to each other to be considered a part of a cluster  
-**minPts**: the minimum number of points to form a dense region
+**min.Pts**: the minimum number of points to form a dense region
 
-* A point is a core point if it has more than a specified number of points (minPts) within eps — These are points that are at the interior of a cluster
-* A border point has fewer than minPts within eps but is in the neighbourhood of a core point
+* A point is a core point if it has more than a specified number of points (min.Pts) within eps — These are points that are at the interior of a cluster
+* A border point has fewer than minPts within eps but is in the neighborhood of a core point
 * A noise point is any point that is not a core point nor a border point (outliers).
 
 ## Example of DBSCAN Clustering with eps = 0.6 & minPts = 2
