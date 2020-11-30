@@ -16,7 +16,7 @@ U-Test is to be used as an alternative to the two-sample t-test (for example bec
 * And order them with respect to their ranks (Figure-2).
 
 <br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 'Figure-1' &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  'Figure-2'
 
 <p align="center">
@@ -41,7 +41,7 @@ U-Test is to be used as an alternative to the two-sample t-test (for example bec
 ## Calculation of U: 
 
 * We calculate 'sum of ranks' and 'mean rank' according to the position of the person (Figure-4).
-* And underline the group with less value of 'sum of ranks', in this case it is 'Sales'
+* And underline the group with less value of 'sum of ranks', in this case, it is 'Sales'
 * Now for each data point in that group, add up how many data-points in that group are smaller in rank.
 * To understand the last point there are 3 different figures. Where first is with data used for this statement the other two are for general understanding.
 
@@ -60,7 +60,7 @@ U-Test is to be used as an alternative to the two-sample t-test (for example bec
 <br>
 
  * Now compare U-value with corresponding P-value{from U distribution table}. 
- * Where n1 and n2 are number of data-points in group-1 and group-2. 
+ * Where n1 and n2 are the number of data-points in group-1 and group-2. 
  * So, n1= 4 and n2 = 3 for Sales and Manager group respectively.
  * We are taking alpha= .05 and it is pre determined significance level.
 <br>
