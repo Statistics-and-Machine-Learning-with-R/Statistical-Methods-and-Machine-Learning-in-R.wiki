@@ -50,6 +50,8 @@ Source: https://www.youtube.com/watch?v=HMOI_lkzW08&t=1s&ab_channel=StatQuestwit
 * Each axis has an eigenvalue whose magnitude indicates the amount of variation captured in that axis
 
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
+
 ## Non-metric MultiDimensional Scaling (NMDS)
 
 * Non-Metric Multidimensional Scaling is fundamentally different than PCA, CA; more robust:  produces an ordination based on a distance or dissimilarity matrix.
@@ -62,7 +64,7 @@ NMDS Maximizes rank-order correlation between distance measures and distance in 
 ## Shepard Diagram
 ![Shepard Diagram](https://user-images.githubusercontent.com/57228346/99193155-6f7d3480-2777-11eb-88db-1db4342d7615.png)
 
-"Goodness-of-fit" is measured by stress, a measure of rank order disagreement between observed & fitted(in the reduced dimension) distance. Ideally all points should fall on the monotonic "red" line.
+"Goodness-of-fit" is measured by stress, a measure of rank order disagreement between observed & fitted(in the reduced dimension) distance. Ideally, all points should fall on the monotonic "red" line.
 Shepard Diagram helps us decide the number of dimensions we should use to plot our ordination results
 
 ![NMDS Shepard Diagram 1](https://user-images.githubusercontent.com/57228346/99193281-4ad58c80-2778-11eb-9560-8b4e089c5dd1.png)
@@ -75,10 +77,10 @@ Like other ordination plots, you should qualitatively identify gradients corresp
 **Differences from eigenanalysis** :
 
 * Does not extract components(based on distances) so axes are meaningless
-* The plot can be rotated, translated or scaled as long as relative distances are maintained
+* The plot can be rotated, translated, or scaled as long as relative distances are maintained
 
 
-## Scree Plot (For PCA, PCoA or NMDS) 
+## Scree Plot (For PCA, PCoA, or NMDS) 
 ![Scree Plot](https://user-images.githubusercontent.com/57228346/99193400-f41c8280-2778-11eb-907d-254310c14ad6.png)
 
 In multivariate statistics, a scree plot is a line plot of the eigenvalues of factors or principal components in an analysis. The scree plot is used to determine the number of principal components to keep in a principal component analysis (PCA)
