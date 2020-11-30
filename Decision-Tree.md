@@ -20,6 +20,9 @@ Entropy is the measure of randomness in the universe of discourse.
 
 Source: https://en.wikipedia.org/wiki/Decision_tree_learning
 
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
+
 ## OVERFITTING IN DECISION TREES
 ![Picture3](https://user-images.githubusercontent.com/41183556/98466486-1be77580-21d0-11eb-87d6-879b0d1e66c4.png)
 
