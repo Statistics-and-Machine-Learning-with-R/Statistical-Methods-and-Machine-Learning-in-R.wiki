@@ -10,6 +10,8 @@ For example, you could use a Kruskal-Wallis H test to understand whether exam pe
 
 <br>
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Annova_test%20%26%20Kruskal-wallis_test)
+
 ## Assumptions
 
 1.  Your **dependent variable** should be measured at the ordinal or continuous level (i.e., interval or ratio). Examples of ordinal variables include Likert scales (e.g., a 7-point scale from "strongly agree" through to "strongly disagree")
