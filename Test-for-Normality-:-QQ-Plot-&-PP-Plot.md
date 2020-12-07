@@ -16,3 +16,13 @@ Q-Q Plot,  (Quantile-Quantile Plot), is a is a probability plot, which is a grap
 * P-P plots can be used to visually evaluate the skewness of a distribution.
 
 _Source : https://towardsdatascience.com/explaining-probability-plots-9e5c5d304703_
+
+## Shapiro-Wilks Test
+
+The Shapiro-Wilk test examines if a variable is normally distributed in some population.
+
+![SHapiro Test code#](https://user-images.githubusercontent.com/57228346/101418224-a0bbd100-38ed-11eb-99f2-a7602b4f42ef.png)
+
+** Shapiro-Wilk Test Result in R
+* If W is very small then distribution is probably not normal
+* p-value > 0.05 implies that the distribution of the data are not significantly different from normal distribution. 
