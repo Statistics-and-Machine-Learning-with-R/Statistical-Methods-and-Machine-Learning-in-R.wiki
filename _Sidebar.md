@@ -43,5 +43,3 @@
 * [Artificial Neural Networks](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/wiki/Artificial-Neural-Network)
 
 ## [5-Implementation of above algorithms in R](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Implementation-in-R)
-
-## [6-Lectures + Tutorials](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Implementation-in-R)
