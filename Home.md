@@ -2,7 +2,7 @@
 
 ## Statistics and Machine learning with R:
  
-### The wiki contains the theoretical concepts and tutorials of the Statistical approach to various research problems, especially for bio-information analysis. 
+### The wiki contains the theoretical concepts of various Statistical Methods, especially for bio-information analysis. 
 
 * Look at the right side of this page, there are sections of topics discussing each point technically and descriptively.
   
