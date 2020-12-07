@@ -27,7 +27,7 @@ Copy the contents of the file in a notepad on your PC and save as a .csv file.
 * [Artificial Neural Network](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
 
 **3**. Right-click on the file to save the link as a .R file<br/>
-_If there is a failure in Step 3, perform Step 4 & 5, otherwise, proceed to Step 6_
+_**If there is a failure in Step 3, perform Step 4 & 5, otherwise, proceed to Step 6**_
 
 **4**. Open a new script in RStudio
 
