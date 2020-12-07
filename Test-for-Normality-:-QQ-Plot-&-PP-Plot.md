@@ -23,6 +23,6 @@ The Shapiro-Wilk test examines if a variable is normally distributed in some pop
 
 ![SHapiro Test code#](https://user-images.githubusercontent.com/57228346/101418224-a0bbd100-38ed-11eb-99f2-a7602b4f42ef.png)
 
-** Shapiro-Wilk Test Result in R
+**Shapiro-Wilk Test Result in R**
 * If W is very small then distribution is probably not normal
 * p-value > 0.05 implies that the distribution of the data are not significantly different from normal distribution. 
