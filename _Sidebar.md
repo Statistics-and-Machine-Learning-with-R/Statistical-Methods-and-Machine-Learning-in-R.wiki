@@ -14,6 +14,7 @@
 
 ## 2-Data Pre-processing
 * [Normalization](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalization)
+* [Test for Normality](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Test-for-Normality)
 
 ## 3-Checking for Significant Differences
 **Group Comparison of Variables within 2 Groups**
