@@ -14,7 +14,7 @@
 
 ## 2-Data Pre-processing
 * [Normalization](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/Normalization)
-* [Test for Normality : QQ Plot & PP Plot](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Test-for-Normality)
+* [Test for Normality : QQ Plot & PP Plot](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/wiki/Test-for-Normality-:-QQ-Plot-&-PP-Plot)
 
 ## 3-Checking for Significant Differences
 **Group Comparison of Variables within 2 Groups**
