@@ -17,7 +17,7 @@ Q-Q Plot,  (Quantile-Quantile Plot), is a is a probability plot, which is a grap
 
 _Source : https://towardsdatascience.com/explaining-probability-plots-9e5c5d304703_
 
-## Shapiro-Wilks Test
+## Shapiro-Wilk Test
 
 The Shapiro-Wilk test examines if a variable is normally distributed in some population.
 
