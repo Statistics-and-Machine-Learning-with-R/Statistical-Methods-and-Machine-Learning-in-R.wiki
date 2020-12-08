@@ -19,9 +19,9 @@ Copy the contents of the file in a notepad on your PC and save as a .csv file.
 (To save as a .csv file, just add a .csv at the end of your file name) 
 
 
-* [T-Test & U-Test](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significance%20Differential%20Tests)
-* [ANOVA & Kruskal-Wallis-Test](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Annova_test%20%26%20Kruskal-wallis_test)
-* [ANOSIM & PERMANOVA](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significance%20Differential%20Tests)
+* [T-Test & U-Test](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/T_test%20%26%20Mann-Whitney-U_test)
+* [ANOVA & Kruskal-Wallis-Test](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/ANOVA_test%20%26%20Kruskal-Wallis_test)
+* [ANOSIM & PERMANOVA](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Anosim_test%20%26%20Permanova_test)
 * [Clustering & Ordination](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
 * [Decision Tree](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
 * [Artificial Neural Network](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
