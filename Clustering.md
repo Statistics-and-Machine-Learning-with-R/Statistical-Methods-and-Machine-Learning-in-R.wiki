@@ -1,5 +1,7 @@
 ## Clustering
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
+
 ![Clustering](https://user-images.githubusercontent.com/57228346/99085088-10c58880-25c8-11eb-93c5-0889c97dec30.png)
 
 Clustering is the task of dividing the population or data points into a number of groups such that data points in the same groups are more similar to other data points in the same group than those in other groups. In simple words, the aim is to segregate groups with similar traits and assign them into clusters.
@@ -38,8 +40,6 @@ K means is an iterative clustering algorithm that aims to find local maxima in e
 ## Example of K-Means CLustering with k=2
 ![K Means](https://user-images.githubusercontent.com/57228346/99087249-d7424c80-25ca-11eb-9bb2-f665c63de83a.PNG)
 ![K Means 1](https://user-images.githubusercontent.com/57228346/99087244-d6a9b600-25ca-11eb-95e4-0f2311bbf5d9.PNG)
-
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
 
 ## DBSCAN Clustering
 
@@ -146,3 +146,5 @@ Clustering has a large no. of applications spread across various domains. Some o
 * Anomaly detection
 
 _For more details visit: https://www.analyticsvidhya.com/blog/2016/11/an-introduction-to-clustering-and-different-methods-of-clustering/#:~:text=Clustering%20is%20the%20task%20of,and%20assign%20them%20into%20clusters. which is also the source._
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
