@@ -1,5 +1,8 @@
 # Artificial Neural Network
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
+
+
 Artificial Neural Networks (ANN) is a supervised learning system built of a large number of simple elements, called neurons or perceptrons. Each neuron can make simple decisions, and feeds those decisions to other neurons, organized in interconnected layers. Together, the neural network can emulate almost any function, and answer practically any question, given enough training samples and computing power.
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;![](https://github.com/Rizvix0/Statistical-Methods-and-Machine-Learning-in-R/blob/master/doc/images/ANN.1.png?raw=true)
@@ -45,8 +48,6 @@ In order to discover the optimal weights for the neurons, we perform a backward 
 
 ### Hyperparameter: 
 A hyperparameter is a setting that affects the structure or operation of the neural network. In real deep learning projects, tuning hyperparameters is the primary way to build a network that provides accurate predictions for a certain problem. Common hyperparameters include the number of hidden layers, the activation function, and how many times (epochs) training should be repeated.
-
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
 
 ### What is a Perceptron?
 
@@ -152,4 +153,7 @@ Source: https://missinglink.ai/guides/neural-network-concepts/complete-guide-art
 
 
 _Source (Content & Images): https://missinglink.ai/guides/neural-network-concepts/complete-guide-artificial-neural-networks/_ 
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
+
 
