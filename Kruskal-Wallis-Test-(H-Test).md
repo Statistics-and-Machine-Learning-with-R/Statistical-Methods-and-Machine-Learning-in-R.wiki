@@ -1,4 +1,7 @@
-## Kruskal-Wallis-Test (H-Test)
+## Kruskal-Wallis-Test (H-Test) :
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Annova_test%20%26%20Kruskal-wallis_test)
+
 ![kw](https://user-images.githubusercontent.com/49519053/99197845-2c31be80-2795-11eb-97b7-5779a1b705b8.png)
 <p align="justify">
 
@@ -10,7 +13,6 @@ For example, you could use a Kruskal-Wallis H test to understand whether exam pe
 
 <br>
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Annova_test%20%26%20Kruskal-wallis_test)
 
 ## Assumptions
 
@@ -78,4 +80,6 @@ H = 6.72
 Since it is a non-parametric method, the Kruskal–Wallis test does not assume a normal distribution of the residuals, unlike the analogous one-way analysis of variance. If the researcher can make the assumptions of an identically shaped and scaled distribution for all groups, except for any difference in medians, then the null hypothesis is that the medians of all groups are equal, and the alternative hypothesis is that at least one population median of one group is different from the population median of at least one other group.
 
 </p>
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Annova_test%20%26%20Kruskal-wallis_test)
 
