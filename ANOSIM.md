@@ -1,5 +1,7 @@
 ## Analysis of Similarities
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Anosim_test%20%26%20Permanova_test)
+
 ![ANOSIM](https://user-images.githubusercontent.com/57228346/80886521-258e9e80-8cbe-11ea-812e-71b4dd6cbd5e.jpg)
 
 ANOSIM tests whether distances between groups are greater than within groups. Given a matrix of rank dissimilarities between a set of samples, each solely belongs to one treatment group, the ANOSIM tests whether we can reject the null hypothesis that the similarity between groups is greater than or equal to the similarity within the groups.
@@ -17,7 +19,6 @@ The ANOSIM test is similar to an ANOVA hypothesis test, but it uses a dissimilar
 
 <br>
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Anosim_test%20%26%20Permanova_test)
 
 ## The ANOSIM R
 The ANOSIM statistic compares the mean of ranked dissimilarities between groups to the mean of ranked dissimilarities within groups. An R-value close to "1.0" suggests dissimilarity between groups while an R-value close to "0" suggests an even distribution of high and low ranks within and between groups. R values below "0" suggest that dissimilarities are greater within groups than between groups. See Clarke and Gorley (2001) for a guide to interpreting ANOSIM R values.
@@ -71,3 +72,5 @@ ecologically unlikely
 * Criticism of this and other (dis)similarity-based methods should be considered (e.g. Warton et al., 2012).
 
 _Source: https://mb3is.megx.net/gustame/hypothesis-tests/anosim_
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Anosim_test%20%26%20Permanova_test)
