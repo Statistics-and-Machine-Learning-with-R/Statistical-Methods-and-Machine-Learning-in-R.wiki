@@ -1,5 +1,7 @@
 ## PERMANOVA over [ANOSIM](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOSIM)?
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Anosim_test%20%26%20Permanova_test)
+
 ![Permanova](https://user-images.githubusercontent.com/49519053/99197904-a3ffe900-2795-11eb-864b-5ce356d1da29.png)
 
 ANOSIM tests whether distances between groups are greater than within groups. PERMANOVA tests whether distances differ between groups.
@@ -10,8 +12,6 @@ Both tests are sensitive to unbalanced designs and differences in dispersion (va
 ![PERMANOVA](https://user-images.githubusercontent.com/57228346/81161794-6faca400-8f8c-11ea-9eef-e261ea05a01e.png)
 
 <br>
-
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Anosim_test%20%26%20Permanova_test)
 
 ## The F-Ratio :
 
@@ -53,4 +53,6 @@ According to Anderson (2001), the only assumption of PERMANOVA is that the objec
 * Criticisms of this and other (dis)similarity-based methods should be taken into account (e.g. Warton et al. 2012).
 
 
-Source: https://mb3is.megx.net/gustame/hypothesis-tests/manova/npmanova
+_Source: https://mb3is.megx.net/gustame/hypothesis-tests/manova/npmanova_
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Anosim_test%20%26%20Permanova_test)
