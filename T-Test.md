@@ -1,4 +1,6 @@
-## What is T-Test:  
+## What is T-Test 
+
+## [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/T_test%20%26%20Mann-Whitney-U_test):  
 
 ![t-test](https://user-images.githubusercontent.com/49519053/99195497-6c3d7500-2786-11eb-8058-4a133f796f96.png)
 
@@ -6,7 +8,6 @@
 <p align="justify">
 A t-test is a statistical hypothesis check which checks if two means/averages (of two groups) are reliably different from each other
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/T_test%20%26%20Mann-Whitney-U_test)
 ### Why not just MEAN:
 * Looking at mean may show a difference but we cannot be sure if it is a reliable difference.
 * For example: If two-person(you and me) flip the coin 100 times and you get more heads,<br/> does that mean in the future you will again get more head? NO, because it's just a chance
@@ -86,6 +87,7 @@ A t-test is a statistical hypothesis check which checks if two means/averages (o
 
 </p>
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/T_test%20%26%20Mann-Whitney-U_test)
 
  
  
