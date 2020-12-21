@@ -1,6 +1,6 @@
-## What is T-Test 
+## What is T-Test : 
 
-## [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/T_test%20%26%20Mann-Whitney-U_test):  
+## [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/T_test%20%26%20Mann-Whitney-U_test)
 
 ![t-test](https://user-images.githubusercontent.com/49519053/99195497-6c3d7500-2786-11eb-8058-4a133f796f96.png)
 
