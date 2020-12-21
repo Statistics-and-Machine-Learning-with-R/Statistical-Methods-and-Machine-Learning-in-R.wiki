@@ -1,4 +1,7 @@
 # DECISION TREE 
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
+
 ![hunts (1)](https://user-images.githubusercontent.com/57228346/99192673-5de65d80-2774-11eb-949c-57e8d3db31dc.png)
 
 ## WHAT IS A DECISION TREE
@@ -21,8 +24,6 @@ Entropy is the measure of randomness in the universe of discourse.
 Source: https://en.wikipedia.org/wiki/Decision_tree_learning
 
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
-
 ## OVERFITTING IN DECISION TREES
 ![Picture3](https://user-images.githubusercontent.com/41183556/98466486-1be77580-21d0-11eb-87d6-879b0d1e66c4.png)
 
@@ -38,3 +39,5 @@ Source: https://www.semanticscholar.org/paper/Image-Classification-and-Text-Extr
 * A Decision Tree is Pruned to reduce overfitting and attain better results. <Br/>
 * Pruning reduces the size of decision trees by removing parts of the tree that do not provide power to classify instances.<Br/>
 * At each stage of splitting the tree, we check the cross-validation error. If the error does not decrease significantly enough then we stop.
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
