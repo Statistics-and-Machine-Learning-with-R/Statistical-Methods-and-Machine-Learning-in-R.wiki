@@ -1,4 +1,7 @@
 # Ordination
+
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
+
 Ordination is a collective term for multivariate techniques that summarize a multidimensional dataset in such a way that when it is projected onto a low-dimensional space, any intrinsic pattern the data may possess becomes apparent upon visual inspection.
 
 ![Ordination](https://user-images.githubusercontent.com/57228346/98506510-f738df80-225b-11eb-992e-e207d6dff341.PNG)
@@ -50,8 +53,6 @@ Source: https://www.youtube.com/watch?v=HMOI_lkzW08&t=1s&ab_channel=StatQuestwit
 * Each axis has an eigenvalue whose magnitude indicates the amount of variation captured in that axis
 
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
-
 ## Non-metric MultiDimensional Scaling (NMDS)
 
 * Non-Metric Multidimensional Scaling is fundamentally different than PCA, CA; more robust:  produces an ordination based on a distance or dissimilarity matrix.
@@ -87,3 +88,4 @@ In multivariate statistics, a scree plot is a line plot of the eigenvalues of fa
 
 In this case, we can see 2 Principal Components are enough to capture approximately 90% variance of data with respect to all the dimensions
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
