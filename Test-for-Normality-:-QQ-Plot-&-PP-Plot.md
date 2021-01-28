@@ -1,3 +1,8 @@
+# [Click for R-Script for PP-Plot](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/blob/master/Significant%20Difference%20Tests/PP%20Plot.R)
+
+# [Click for R-Script for Shapiro-Wilks-Test](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/blob/master/Understand_R_Basics/Normalization%20%26%20Test%20for%20Normality.R)
+
+
 ## QQ Plot
 
 ![qq plot](https://user-images.githubusercontent.com/57228346/101380783-3c314f80-38b6-11eb-95b3-699b6c566857.png)
