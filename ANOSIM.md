@@ -1,6 +1,6 @@
 ## Analysis of Similarities
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Anosim_test%20%26%20Permanova_test)
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/ANOSIM_test%20%26%20PERMANOVA_test)
 
 ![ANOSIM](https://user-images.githubusercontent.com/57228346/80886521-258e9e80-8cbe-11ea-812e-71b4dd6cbd5e.jpg)
 
