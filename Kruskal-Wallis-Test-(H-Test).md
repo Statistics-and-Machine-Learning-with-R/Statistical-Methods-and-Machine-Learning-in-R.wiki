@@ -1,6 +1,6 @@
 ## Kruskal-Wallis-Test (H-Test) :
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Annova_test%20%26%20Kruskal-wallis_test)
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/ANOVA_test%20%26%20Kruskal-Wallis_test)
 
 ![kw](https://user-images.githubusercontent.com/49519053/99197845-2c31be80-2795-11eb-97b7-5779a1b705b8.png)
 <p align="justify">
