@@ -1,6 +1,6 @@
 ## Analysis of Variance :
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/Annova_test%20%26%20Kruskal-wallis_test)
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/ANOVA_test%20%26%20Kruskal-Wallis_test)
 
 ![anova 1](https://user-images.githubusercontent.com/49519053/99197071-5df45680-2790-11eb-8b6e-16b46706985f.png)
 <p align="justify">
