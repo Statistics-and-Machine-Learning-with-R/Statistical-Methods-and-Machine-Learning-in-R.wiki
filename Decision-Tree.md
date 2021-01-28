@@ -1,6 +1,6 @@
 # DECISION TREE 
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning)
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Supervised%20Learning/Decision-Tree)
 
 ![hunts (1)](https://user-images.githubusercontent.com/57228346/99192673-5de65d80-2774-11eb-949c-57e8d3db31dc.png)
 
