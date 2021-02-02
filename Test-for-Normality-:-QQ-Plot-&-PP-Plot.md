@@ -2,7 +2,7 @@
 
 # [Click for R-Script for QQ-Plot](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/blob/master/Understand_R_Basics/QQ%20Plot.R)
 
-# [Click for R-Script for Shapiro-Wilks-Test](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/blob/master/Understand_R_Basics/Normalization%20%26%20Test%20for%20Normality.R)
+# [Click for R-Script for Shapiro-Wilks-Test](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/blob/master/Understand_R_Basics/Test%20for%20Normality%20_%20Shapiro%20Test.R)
 
 
 ## QQ Plot
