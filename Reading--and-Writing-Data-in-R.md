@@ -1,5 +1,7 @@
 # INPUT
 
+# [Click for RScript](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/blob/master/Understand_R_Basics/Data_Input_%26_Output_in_R.R)
+
 * The input format is quite easy. We just have to know the path of the file.
   
   **df <- read.csv("C:/Desktop/airquality.csv")**
