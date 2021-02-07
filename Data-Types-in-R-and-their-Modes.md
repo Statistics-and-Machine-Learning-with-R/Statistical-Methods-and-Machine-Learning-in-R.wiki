@@ -1,5 +1,7 @@
 # Data Types
 
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/blob/master/Understand_R_Basics/Data_Types_in_R.R)
+
 ![Wiki_Page_DataTypes_1 (1)](https://user-images.githubusercontent.com/41183556/99088885-e924ef00-25cc-11eb-9b7d-cc84b1d2f33b.png)
 
 There are several data types depending upon the nature of work one has to do. Following is a list in which you can store data.
