@@ -49,4 +49,9 @@ We can use below algorithms for supervised learning.
 
 ### UnSupervised Learning:
 
+Unsupervised learning algorithms are used to group cases based on similar attributes, or naturally occurring trends, patterns, or relationships in the data
+* Finding similar instances (clustering)
+* Anomaly detection (finding outliers/noise)
+* Finding correlation, significant differences or similarities between variables or groups of instances
+
 
