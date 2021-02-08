@@ -1,7 +1,6 @@
 # R Packages
 
 
-
 * Many useful R functions come in packages
 * They increase the power of R by improving existing base R functionalities
 * They bundle together code, data, documentation, and tests
@@ -25,7 +24,9 @@ You can also get help on them by
  **help(package =“<the package’s name>”)**
 
 
-# Example : tidyr
+# Example: tidyr
+
+# (Click for RScript)[https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/blob/master/Understand_R_Packages/tidyr.R]
 
 ## What is Tidy Data?
 
