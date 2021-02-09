@@ -1,6 +1,6 @@
 ## Clustering
 
-# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Unsupervised%20Learning)
+# [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/blob/master/Unsupervised%20Learning/Clustering_kmeans_hierarchical_dbscan.R)
 
 ![Clustering](https://user-images.githubusercontent.com/57228346/99085088-10c58880-25c8-11eb-93c5-0889c97dec30.png)
 
