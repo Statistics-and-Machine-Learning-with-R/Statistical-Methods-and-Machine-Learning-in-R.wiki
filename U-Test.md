@@ -39,6 +39,7 @@ U-Test is to be used as an alternative to the two-sample t-test (for example bec
 ![u-test2](https://user-images.githubusercontent.com/49519053/99196517-19b38700-278d-11eb-855a-8b3322f04ff8.png)
 
 <br>
+
 ## Calculation of U: 
 
 * We calculate 'sum of ranks' and 'mean rank' according to the position of the person (Figure-4).
