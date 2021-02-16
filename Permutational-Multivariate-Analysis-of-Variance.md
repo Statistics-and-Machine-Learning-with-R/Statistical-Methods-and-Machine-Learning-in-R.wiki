@@ -1,4 +1,3 @@
-## PERMANOVA over [ANOSIM](https://github.com/Rizvix0/DE_Project_MetaProtStat/wiki/ANOSIM)?
 
 # [Click for R-Script](https://github.com/Statistics-and-Machine-Learning-with-R/Statistical-Methods-and-Machine-Learning-in-R/tree/master/Significant%20Difference%20Tests/ANOSIM_test%20%26%20PERMANOVA_test)
 
