@@ -52,6 +52,30 @@ Source: https://www.youtube.com/watch?v=HMOI_lkzW08&t=1s&ab_channel=StatQuestwit
     * PC”n”/PCoA”n” would span in the direction of “n”th most variation
 * Each axis has an eigenvalue whose magnitude indicates the amount of variation captured in that axis
 
+## Redundancy Analysis (RDA)
+![RDA_plot](https://user-images.githubusercontent.com/57228346/108284421-7b690000-7185-11eb-8547-98f7aaf020a6.png)
+
+Redundancy Analysis can analyse relationships between 2 tables of variables. It is very similar to PCA.
+
+## PCA vs RDA
+RDA can be labelled as constrained PCA. While PCA, being without constraints, can search for variables that can best explain sample composition, RDA only searches for the best explanatory and defining variables.
+
+## Correspondance Analysis (CA)
+![CA_Biplot](https://user-images.githubusercontent.com/57228346/108288677-5082aa00-718d-11eb-9db8-61c3e96a97ea.png)
+
+## PCA vs CA
+While PCA decomposes relations between columns only, CA decomposes columns and rows simultaneously. CA is more suitable for categorical data than continuous data. 
+
+Another similar technique to PCA is Correspondance Analysis which can summarise a set of 2-dimensional data.
+
+## Canonical Correspondance Analysis (CCA)
+![CCA](https://user-images.githubusercontent.com/57228346/108291431-95f5a600-7192-11eb-9c04-0d57ac163b89.png)
+
+Canonical Correspondance Analysis identifies patterns in 2 multivariate datasets & constructs sets of transformed variables by projecting data on these variables
+
+## PCA vs CCA
+PCA looks for patterns within a single dataset that can represent the maximum distribution of data whereas CCA looks for patterns within 2 datasets describing internal variability
+
 
 ## Non-metric MultiDimensional Scaling (NMDS)
 
