@@ -9,7 +9,7 @@ We will focus on understanding the basic difference between two very common type
 ### Supervised Learning:
 
 
-Before we digging into the technical part, I’ll take a simple example of how
+Before we dig into the technical part, I’ll take a simple example of how
 a small baby learns things. Well, for example, we have shown two pictures to a baby.
 We told the baby that, the first picture is an apple and the second picture is a banana. <br/> 
 
