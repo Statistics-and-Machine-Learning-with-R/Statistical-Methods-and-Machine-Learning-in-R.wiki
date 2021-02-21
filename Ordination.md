@@ -49,7 +49,7 @@ Source: https://www.youtube.com/watch?v=HMOI_lkzW08&t=1s&ab_channel=StatQuestwit
     * PCo2/PCo2/Dim2 would span in the direction of 2nd most variation
     * .
     * .
-    * PC”n”/PCoA”n” would span in the direction of “n”th most variation
+    * PC”n”/PCoA”n”/Dim"n" would span in the direction of “n”th most variation
 * Each axis has an eigenvalue whose magnitude indicates the amount of variation captured in that axis
 
 ## Redundancy Analysis (RDA)
