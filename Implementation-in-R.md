@@ -35,4 +35,4 @@ _**If there is a failure in Step 3, perform Step 4 & 5, otherwise, proceed to St
 
 **5**. From the R script that we have provided, copy the whole code and paste it into the new R script that you have created.
 
-**6**. Hit Run button
+**6**. Select the whole code (Ctrl\strg + A), and click the "Source" button (top-right corner)
